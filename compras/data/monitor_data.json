@@ -1,55 +1,55 @@
 {
- "corte": "2026-12-02",
+ "corte": "2026-12-03",
  "anio": "2026",
  "fuente": "Guatecompras OCDS (ocds.guatecompras.gt), Minfin — CC BY 4.0",
  "general": {
-  "total": 51869239805.04,
-  "procesos": 266869,
-  "adjudicaciones": 280526,
-  "proveedores": 9987,
+  "total": 51990373191.93001,
+  "procesos": 267890,
+  "adjudicaciones": 281603,
+  "proveedores": 10011,
   "compradores": 492,
   "unidades": 858,
-  "top5_proveedores_pct": 0.10012439217984014,
+  "top5_proveedores_pct": 0.09992167632115337,
   "compradores_top": [
    {
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-    "Q": 10645787631.09,
-    "n": 172466
+    "Q": 10684008553.95,
+    "n": 172993
    },
    {
     "nombre": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
-    "Q": 6920837420.26,
-    "n": 1413
+    "Q": 6921810310.26,
+    "n": 1418
    },
    {
     "nombre": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 3213549806.61,
-    "n": 39135
+    "Q": 3230256050.04,
+    "n": 39391
    },
    {
     "nombre": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
-    "Q": 2575238815.43,
-    "n": 8293
+    "Q": 2575627036.67,
+    "n": 8329
    },
    {
     "nombre": "MINISTERIO DE LA DEFENSA NACIONAL",
-    "Q": 2110728426.9099998,
-    "n": 1904
+    "Q": 2111278299.46,
+    "n": 1912
    },
    {
     "nombre": "MINISTERIO DE DESARROLLO SOCIAL",
-    "Q": 1545053398.58,
-    "n": 827
+    "Q": 1478017398.58,
+    "n": 829
    },
    {
     "nombre": "EMPRESA PORTUARIA QUETZAL -EPQ-",
-    "Q": 1383303587.89,
+    "Q": 1383309557.89,
     "n": 606
    },
    {
     "nombre": "MINISTERIO DE GOBERNACIÓN",
-    "Q": 1147679329.24,
-    "n": 4870
+    "Q": 1148901255.62,
+    "n": 4883
    },
    {
     "nombre": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
@@ -58,8 +58,8 @@
    },
    {
     "nombre": "MINISTERIO DE FINANZAS PÚBLICAS",
-    "Q": 876587562.24,
-    "n": 477
+    "Q": 876625962.24,
+    "n": 478
    },
    {
     "nombre": "FIDEICOMISO DE TRANSPORTE DE LA CIUDAD DE GUATEMALA",
@@ -68,8 +68,8 @@
    },
    {
     "nombre": "INSTITUTO TÉCNICO DE CAPACITACIÓN Y PRODUCTIVIDAD -INTECAP-",
-    "Q": 546739307.36,
-    "n": 299
+    "Q": 547580758.68,
+    "n": 302
    },
    {
     "nombre": "MUNICIPALIDAD DE QUETZALTENANGO, QUETZALTENANGO",
@@ -78,8 +78,8 @@
    },
    {
     "nombre": "MINISTERIO DE EDUCACIÓN",
-    "Q": 331208220.57,
-    "n": 2490
+    "Q": 331381220.57,
+    "n": 2492
    },
    {
     "nombre": "EMPRESA PORTUARIA NACIONAL SANTO TOMÁS DE CASTILLA -EMPORNA…",
@@ -88,8 +88,8 @@
    },
    {
     "nombre": "MINISTERIO DE CULTURA Y DEPORTES",
-    "Q": 318537224.6,
-    "n": 629
+    "Q": 318616424.6,
+    "n": 630
    },
    {
     "nombre": "REGISTRO NACIONAL DE LAS PERSONAS -RENAP-",
@@ -108,8 +108,8 @@
    },
    {
     "nombre": "EMPRESA ELÉCTRICA MUNICIPAL DE JALAPA",
-    "Q": 211759225.93,
-    "n": 15
+    "Q": 211848225.93,
+    "n": 16
    }
   ],
   "unidades_top": [
@@ -122,8 +122,8 @@
    {
     "nombre": "UNIDAD DE CONSULTA EXTERNA DE ENFERMEDADES",
     "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 3110735093.11,
-    "n": 42904
+    "Q": 3117423337.9,
+    "n": 43009
    },
    {
     "nombre": "UNIDAD EJECUTORA DE CONSERVACION VIAL",
@@ -140,7 +140,7 @@
    {
     "nombre": "DEPARTAMENTO DE COMPRAS",
     "entidad": "EMPRESA PORTUARIA QUETZAL -EPQ-",
-    "Q": 1383303587.89,
+    "Q": 1383309557.89,
     "n": 606
    },
    {
@@ -152,20 +152,20 @@
    {
     "nombre": "CUERPO DE INGENIEROS DEL EJERCITO DE GUATEMALA TCIFVA",
     "entidad": "MINISTERIO DE LA DEFENSA NACIONAL",
-    "Q": 933663742.9799999,
-    "n": 65
-   },
-   {
-    "nombre": "FONDO DE DESARROLLO SOCIAL",
-    "entidad": "MINISTERIO DE DESARROLLO SOCIAL",
-    "Q": 900411385.53,
-    "n": 97
+    "Q": 933584242.9799999,
+    "n": 64
    },
    {
     "nombre": "DIRECCION DE ADQUISICIONES",
     "entidad": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
     "Q": 879255038.8799999,
     "n": 70
+   },
+   {
+    "nombre": "FONDO DE DESARROLLO SOCIAL",
+    "entidad": "MINISTERIO DE DESARROLLO SOCIAL",
+    "Q": 828425385.53,
+    "n": 98
    },
    {
     "nombre": "DIRECCION GENERAL DE ADQUISICIONES DEL ESTADO",
@@ -182,14 +182,14 @@
    {
     "nombre": "HOSPITAL GENERAL SAN JUAN DE DIOS",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 704248430.73,
-    "n": 7488
+    "Q": 710818089.18,
+    "n": 7581
    },
    {
     "nombre": "HOSPITAL GENERAL DE ENFERMEDADES",
     "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 639244182.11,
-    "n": 11001
+    "Q": 644747908.89,
+    "n": 11050
    },
    {
     "nombre": "FONDO DE PROTECCION SOCIAL",
@@ -200,26 +200,26 @@
    {
     "nombre": "HOSPITAL ROOSEVELT",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 569348292.88,
-    "n": 6270
+    "Q": 570913049.88,
+    "n": 6292
    },
    {
     "nombre": "Dirección General de la Policía Nacional Civil -PNC-",
     "entidad": "MINISTERIO DE GOBERNACIÓN",
-    "Q": 568020597.35,
-    "n": 906
+    "Q": 568838490.85,
+    "n": 912
    },
    {
     "nombre": "INTECAP",
     "entidad": "INSTITUTO TÉCNICO DE CAPACITACIÓN Y PRO…",
-    "Q": 535249638.21,
-    "n": 120
+    "Q": 536091089.53000003,
+    "n": 123
    },
    {
     "nombre": "COMANDANCIA DE LA MARINA DE LA DEFENSA NACIONAL",
     "entidad": "MINISTERIO DE LA DEFENSA NACIONAL",
-    "Q": 528399219.82,
-    "n": 321
+    "Q": 528434469.82,
+    "n": 322
    },
    {
     "nombre": "TRANSPORTE DIRECCIÓN DE OPERACIONES",
@@ -230,16 +230,16 @@
    {
     "nombre": "CENTRO DE ATENCION MEDICA INTEGRAL PARA PENSIONADOS, CAMIP …",
     "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 439729821.91,
-    "n": 6178
+    "Q": 443103645.31,
+    "n": 6222
    }
   ],
   "proveedores_top": [
    {
     "nombre": "J.I. COHEN, S.A.",
     "persona": false,
-    "Q": 1542936990.05,
-    "n": 16781
+    "Q": 1543200301.39,
+    "n": 16787
    },
    {
     "nombre": "CONSORCIO VÍAS TERRESTRES DEL ATLÁNTICO - (VIATLA).",
@@ -250,8 +250,8 @@
    {
     "nombre": "COMPAÑIA FARMACEUTICA LANQUETIN, S.A.",
     "persona": false,
-    "Q": 932498121.6800001,
-    "n": 4281
+    "Q": 933823943.9300001,
+    "n": 4297
    },
    {
     "nombre": "GOBIERNO DE LOS ESTADOS UNIDOS DE AMERICA",
@@ -280,20 +280,20 @@
    {
     "nombre": "AGENCIA FARMACEUTICA INTERNACIONAL, S.A.",
     "persona": false,
-    "Q": 610599620.0600001,
-    "n": 7658
+    "Q": 610568305.48,
+    "n": 7659
    },
    {
     "nombre": "REUS PHARMA, S.A.",
     "persona": false,
-    "Q": 578895327.45,
-    "n": 7588
+    "Q": 581020185.45,
+    "n": 7607
    },
    {
     "nombre": "DISTRIBUIDORA DE ELECTRICIDAD DE OCCIDENTE, S.A.",
     "persona": false,
-    "Q": 551441788.59,
-    "n": 40
+    "Q": 551442897.8299999,
+    "n": 41
    },
    {
     "nombre": "LUCERO,MARROQUÍN,,ALEJANDRO,JOSÉ",
@@ -334,8 +334,8 @@
    {
     "nombre": "CENTRO DISTRIBUIDOR, S.A.",
     "persona": false,
-    "Q": 356329290.79,
-    "n": 4632
+    "Q": 364014441.07,
+    "n": 4724
    },
    {
     "nombre": "CONSTRUCTORA CACERES & MAZARIEGOS, S.A.",
@@ -346,8 +346,8 @@
    {
     "nombre": "LABYMED, S.A.",
     "persona": false,
-    "Q": 342962698.71,
-    "n": 5183
+    "Q": 344470743.71,
+    "n": 5197
    },
    {
     "nombre": "DISTRIBUIDORA DE ELECTRICIDAD DE ORIENTE, S.A.",
@@ -360,211 +360,211 @@
    {
     "codigo": "7214",
     "nombre": "Construcción pesada (carreteras y puentes)",
-    "Q": 7312586455.005053,
-    "n": 4773
+    "Q": 7387393088.655053,
+    "n": 4856
    },
    {
     "codigo": "8110",
     "nombre": "Servicios de ingeniería",
-    "Q": 5046957151.752528,
-    "n": 1154
+    "Q": 5059294205.952528,
+    "n": 1159
    },
    {
     "codigo": "8310",
     "nombre": "Servicios públicos (energía, agua)",
-    "Q": 2675289074.164781,
-    "n": 1322
+    "Q": 2676093191.899781,
+    "n": 1325
    },
    {
     "codigo": "5114",
     "nombre": "Medicamentos del sistema nervioso",
-    "Q": 1498772582.3606322,
-    "n": 21169
+    "Q": 1508795149.221882,
+    "n": 21301
    },
    {
     "codigo": "8512",
     "nombre": "Servicios médicos especializados",
-    "Q": 1438801941.5439525,
-    "n": 21240
+    "Q": 1441272826.8039525,
+    "n": 21257
    },
    {
     "codigo": "4111",
     "nombre": "Reactivos e instrumentos de laboratorio",
-    "Q": 1163306746.2115755,
-    "n": 18998
-   },
-   {
-    "codigo": "3011",
-    "nombre": "Concreto y cemento",
-    "Q": 1152000608.6821973,
-    "n": 2288
+    "Q": 1166567959.9228256,
+    "n": 19060
    },
    {
     "codigo": "3012",
     "nombre": "Materiales viales",
-    "Q": 1098020669.4388409,
-    "n": 1398
+    "Q": 1108744126.388841,
+    "n": 1412
+   },
+   {
+    "codigo": "3011",
+    "nombre": "Concreto y cemento",
+    "Q": 1069345741.5250545,
+    "n": 2301
    },
    {
     "codigo": "8010",
     "nombre": "Asesoría y consultoría",
-    "Q": 994286772.5985714,
-    "n": 368
+    "Q": 994375772.5985714,
+    "n": 369
    },
    {
     "codigo": "2510",
     "nombre": "Vehículos",
-    "Q": 926086222.6339633,
-    "n": 975
+    "Q": 930416475.7768204,
+    "n": 981
    },
    {
     "codigo": "5019",
     "nombre": "Alimentos preparados",
-    "Q": 895937177.6076239,
-    "n": 3833
+    "Q": 895957327.6076239,
+    "n": 3834
    },
    {
     "codigo": "5111",
     "nombre": "Medicamentos oncológicos",
-    "Q": 886163655.1163889,
-    "n": 11854
+    "Q": 886414865.3963889,
+    "n": 11859
    },
    {
     "codigo": "7810",
     "nombre": "Transporte y mensajería",
-    "Q": 884024705.0487301,
-    "n": 855
+    "Q": 884291905.0487301,
+    "n": 858
    },
    {
     "codigo": "7315",
     "nombre": "Mantenimiento e impresión industrial",
-    "Q": 879022742.0326236,
-    "n": 584
+    "Q": 878938742.0326236,
+    "n": 583
    },
    {
     "codigo": "5112",
     "nombre": "Medicamentos cardiovasculares",
-    "Q": 808392671.2295929,
-    "n": 7155
+    "Q": 811322950.8208429,
+    "n": 7202
    },
    {
     "codigo": "5113",
     "nombre": "Medicamentos hematológicos",
-    "Q": 806705191.7049692,
-    "n": 8191
+    "Q": 806894085.7549691,
+    "n": 8195
    },
    {
     "codigo": "1510",
     "nombre": "Combustibles",
-    "Q": 796442267.7364588,
-    "n": 2126
+    "Q": 798572479.7564588,
+    "n": 2141
    },
    {
     "codigo": "5110",
     "nombre": "Medicamentos antiinfecciosos",
-    "Q": 753706708.9207579,
-    "n": 11623
+    "Q": 754406952.3320079,
+    "n": 11647
    },
    {
     "codigo": "5118",
     "nombre": "Hormonas e insulinas",
-    "Q": 667116692.0842274,
-    "n": 10394
+    "Q": 669899225.7654774,
+    "n": 10432
    },
    {
     "codigo": "4323",
     "nombre": "Software y licencias",
-    "Q": 639440073.472869,
-    "n": 1551
+    "Q": 640222290.1928691,
+    "n": 1562
    }
   ],
   "segmentos": [
    {
     "codigo": "72",
     "nombre": "Construcción y mantenimiento",
-    "Q": 8401627231.410197,
-    "pct": 0.16197706507728368
+    "Q": 8483400523.555197,
+    "pct": 0.1631725260412633
    },
    {
     "codigo": "51",
     "nombre": "Medicamentos",
-    "Q": 6807542692.926844,
-    "pct": 0.13124431201448555
+    "Q": 6826608348.298094,
+    "pct": 0.13130523843513642
    },
    {
     "codigo": "81",
     "nombre": "Ingeniería",
-    "Q": 5520355353.132795,
-    "pct": 0.10642830652390622
+    "Q": 5532939059.432796,
+    "pct": 0.10642237629276381
    },
    {
     "codigo": "30",
     "nombre": "Materiales de construcción",
-    "Q": 3022510210.0114083,
-    "pct": 0.058271727547426266
+    "Q": 2954777903.810456,
+    "pct": 0.05683317357431662
    },
    {
     "codigo": "83",
     "nombre": "Servicios públicos",
-    "Q": 2857296518.212281,
-    "pct": 0.05508653161202962
+    "Q": 2858361345.947281,
+    "pct": 0.054978665673262726
    },
    {
     "codigo": "85",
     "nombre": "Salud (servicios)",
-    "Q": 2115638725.9157448,
-    "pct": 0.04078792621345057
+    "Q": 2121508494.1757448,
+    "pct": 0.040805794687102714
    },
    {
     "codigo": "42",
     "nombre": "Equipo e insumos médicos",
-    "Q": 2107547420.4321585,
-    "pct": 0.04063193191868167
+    "Q": 2121312482.797456,
+    "pct": 0.040802024539549335
    },
    {
     "codigo": "80",
     "nombre": "Gestión",
-    "Q": 2008466770.1276813,
-    "pct": 0.038721731370594016
+    "Q": 2009409820.9076815,
+    "pct": 0.03864965180168362
    },
    {
     "codigo": "50",
     "nombre": "Alimentos",
-    "Q": 1692233462.3224647,
-    "pct": 0.03262499062417404
+    "Q": 1699972752.0416315,
+    "pct": 0.03269783707391242
    },
    {
     "codigo": "43",
     "nombre": "Tecnología",
-    "Q": 1513567005.5980062,
-    "pct": 0.029180435481357042
+    "Q": 1520559579.624673,
+    "pct": 0.029246944891341838
    }
   ],
   "modalidades": [
    {
     "nombre": "Licitación Pública",
-    "Q": 22356947651.72,
-    "n": 4184
+    "Q": 22391233813.64,
+    "n": 4221
    },
    {
     "nombre": "Compra Directa con Oferta Electrónica",
-    "Q": 13639345012.07,
-    "n": 254990
+    "Q": 13696829172.2,
+    "n": 255943
    },
    {
     "nombre": "Procedimientos regulados por el artículo 54 LCE",
-    "Q": 6190094564.65,
-    "n": 10039
+    "Q": 6190482785.89,
+    "n": 10083
    },
    {
     "nombre": "Cotización",
-    "Q": 3823350877.39,
-    "n": 6716
+    "Q": 3840319537.97,
+    "n": 6746
    },
    {
     "nombre": "Convenios y Tratados Internacionales",
-    "Q": 2654221084.92,
-    "n": 149
+    "Q": 2659248964.12,
+    "n": 150
    },
    {
     "nombre": "Contrato Abierto",
@@ -573,13 +573,13 @@
    },
    {
     "nombre": "Negociaciones entre Entidades Públicas",
-    "Q": 754476657.14,
-    "n": 665
+    "Q": 756029638.64,
+    "n": 666
    },
    {
     "nombre": "Procedimientos Regulados por el artículo 44 LCE",
-    "Q": 662306624.43,
-    "n": 1024
+    "Q": 666977777.97,
+    "n": 1029
    }
   ],
   "meses": [
@@ -610,60 +610,60 @@
    },
    {
     "mes": "2026-06",
-    "Q": 4630928705.13,
-    "n": 26750
+    "Q": 4543411945.13,
+    "n": 26748
    },
    {
     "mes": "2026-07",
-    "Q": 3726411780.65,
-    "n": 23455
+    "Q": 3726372178.65,
+    "n": 23453
    },
    {
     "mes": "2026-08",
-    "Q": 3913763217.26,
-    "n": 23456
+    "Q": 3913673991.26,
+    "n": 23454
    },
    {
     "mes": "2026-09",
-    "Q": 6825046929.96,
-    "n": 24027
+    "Q": 6824514165.74,
+    "n": 24012
    },
    {
     "mes": "2026-10",
-    "Q": 5886442865.72,
-    "n": 26320
+    "Q": 5885231070.72,
+    "n": 26311
    },
    {
     "mes": "2026-11",
-    "Q": 6375939172.14,
-    "n": 28876
+    "Q": 6373205623.62,
+    "n": 28835
    },
    {
     "mes": "2026-12",
-    "Q": 349799369.38,
-    "n": 2293
+    "Q": 563056452.01,
+    "n": 3385
    }
   ],
   "tipos_entidad": [
    {
     "nombre": "Administración Central",
-    "Q": 17846835001.77,
-    "n": 59333
+    "Q": 17804078969.32,
+    "n": 59667
    },
    {
     "nombre": "Gobiernos Locales (Municipalidades, Mancomunidades, etc.)",
-    "Q": 14149638504.43,
-    "n": 16581
+    "Q": 14265385659.66,
+    "n": 16682
    },
    {
     "nombre": "Entidades Descentralizadas, Autónomas y de Seguridad Social",
-    "Q": 12683997446.42,
-    "n": 178222
+    "Q": 12728835964.8,
+    "n": 178761
    },
    {
     "nombre": "Empresas Públicas (Nacionales y Municipales)",
-    "Q": 5161283974.42,
-    "n": 10696
+    "Q": 5164390066.28,
+    "n": 10740
    },
    {
     "nombre": "Fideicomisos con fondos públicos",
@@ -680,31 +680,31 @@
  "sectores": {
   "salud": {
    "nombre": "Salud",
-   "total": 13859337437.699999,
-   "procesos": 211601,
-   "adjudicaciones": 223023,
-   "proveedores": 2697,
+   "total": 13914264603.990002,
+   "procesos": 212384,
+   "adjudicaciones": 223853,
+   "proveedores": 2699,
    "compradores": 2,
    "unidades": 190,
-   "top5_proveedores_pct": 0.28080266231946555,
+   "top5_proveedores_pct": 0.280511172445345,
    "compradores_top": [
     {
      "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-     "Q": 10645787631.09,
-     "n": 172466
+     "Q": 10684008553.95,
+     "n": 172993
     },
     {
      "nombre": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 3213549806.61,
-     "n": 39135
+     "Q": 3230256050.04,
+     "n": 39391
     }
    ],
    "unidades_top": [
     {
      "nombre": "UNIDAD DE CONSULTA EXTERNA DE ENFERMEDADES",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 3110735093.11,
-     "n": 42904
+     "Q": 3117423337.9,
+     "n": 43009
     },
     {
      "nombre": "SUBGERENCIA ADMINISTRATIVA",
@@ -715,100 +715,100 @@
     {
      "nombre": "HOSPITAL GENERAL SAN JUAN DE DIOS",
      "entidad": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 704248430.73,
-     "n": 7488
+     "Q": 710818089.18,
+     "n": 7581
     },
     {
      "nombre": "HOSPITAL GENERAL DE ENFERMEDADES",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 639244182.11,
-     "n": 11001
+     "Q": 644747908.89,
+     "n": 11050
     },
     {
      "nombre": "HOSPITAL ROOSEVELT",
      "entidad": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 569348292.88,
-     "n": 6270
+     "Q": 570913049.88,
+     "n": 6292
     },
     {
      "nombre": "CENTRO DE ATENCION MEDICA INTEGRAL PARA PENSIONADOS, CAMIP …",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 439729821.91,
-     "n": 6178
+     "Q": 443103645.31,
+     "n": 6222
     },
     {
      "nombre": "HOSPITAL DE QUETZALTENANGO",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 386848100.27,
-     "n": 6737
+     "Q": 386517255.27,
+     "n": 6730
     },
     {
      "nombre": "CENTRO DE ATENCION MEDICA INTEGRAL PARA PENSIONADOS (CAMIP)",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 373462559.22,
-     "n": 6238
+     "Q": 376305276.62,
+     "n": 6302
     },
     {
      "nombre": "HOSPITAL GENERAL DE ACCIDENTES CEIBAL",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 372628766.66,
-     "n": 15027
+     "Q": 372938338.06,
+     "n": 15047
     },
     {
      "nombre": "UNIDAD DE CONSULTA EXTERNA DE ESPECIALIDADES MEDICO-QUIRURG…",
      "entidad": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-     "Q": 292620498.75,
-     "n": 4605
+     "Q": 294357395.46,
+     "n": 4608
     }
    ],
    "proveedores_top": [
     {
      "nombre": "J.I. COHEN, S.A.",
      "persona": false,
-     "Q": 1438134739.5,
-     "n": 16758
+     "Q": 1438398050.84,
+     "n": 16764
     },
     {
      "nombre": "COMPAÑIA FARMACEUTICA LANQUETIN, S.A.",
      "persona": false,
-     "Q": 931706363.0699999,
-     "n": 4268
+     "Q": 933032185.3199999,
+     "n": 4284
     },
     {
      "nombre": "AGENCIA FARMACEUTICA INTERNACIONAL, S.A.",
      "persona": false,
-     "Q": 589600859.24,
-     "n": 7641
+     "Q": 589569544.66,
+     "n": 7642
     },
     {
      "nombre": "REUS PHARMA, S.A.",
      "persona": false,
-     "Q": 577669929.95,
-     "n": 7573
+     "Q": 579794787.95,
+     "n": 7592
     },
     {
      "nombre": "CENTRO DISTRIBUIDOR, S.A.",
      "persona": false,
-     "Q": 354626958.73,
-     "n": 4627
+     "Q": 362312109.01,
+     "n": 4719
     },
     {
      "nombre": "LABYMED, S.A.",
      "persona": false,
-     "Q": 334632343.8,
-     "n": 5141
+     "Q": 336140388.8,
+     "n": 5155
     },
     {
      "nombre": "SERVICIOS QUIRURGICOS, S.A.",
      "persona": false,
-     "Q": 295721459.61,
-     "n": 5639
+     "Q": 295770818.11,
+     "n": 5654
     },
     {
      "nombre": "AVIV FARMACEUTICA, S.A.",
      "persona": false,
-     "Q": 263645179.9,
-     "n": 3511
+     "Q": 263760839.9,
+     "n": 3514
     },
     {
      "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL",
@@ -819,58 +819,58 @@
     {
      "nombre": "PLENITUD 365, S.A.",
      "persona": false,
-     "Q": 257976245.35999998,
-     "n": 3282
+     "Q": 258851709.32,
+     "n": 3294
     }
    ],
    "familias_top": [
     {
      "codigo": "5114",
      "nombre": "Medicamentos del sistema nervioso",
-     "Q": 1475286028.5167658,
-     "n": 20998
+     "Q": 1485308676.4667659,
+     "n": 21130
     },
     {
      "codigo": "8512",
      "nombre": "Servicios médicos especializados",
-     "Q": 1414903586.6083333,
-     "n": 21192
+     "Q": 1417374471.8683333,
+     "n": 21209
     },
     {
      "codigo": "4111",
      "nombre": "Reactivos e instrumentos de laboratorio",
-     "Q": 1018513423.3551923,
-     "n": 18121
+     "Q": 1021918688.1551923,
+     "n": 18185
     },
     {
      "codigo": "5111",
      "nombre": "Medicamentos oncológicos",
-     "Q": 861930329.7575,
-     "n": 11794
+     "Q": 862181540.0375,
+     "n": 11799
     },
     {
      "codigo": "5112",
      "nombre": "Medicamentos cardiovasculares",
-     "Q": 805598878.8777775,
-     "n": 7095
+     "Q": 808529239.5577774,
+     "n": 7142
     },
     {
      "codigo": "5113",
      "nombre": "Medicamentos hematológicos",
-     "Q": 784658150.7109203,
-     "n": 8149
+     "Q": 784847044.7609203,
+     "n": 8153
     },
     {
      "codigo": "5110",
      "nombre": "Medicamentos antiinfecciosos",
-     "Q": 724171112.9318916,
-     "n": 11451
+     "Q": 724871437.4318916,
+     "n": 11475
     },
     {
      "codigo": "5118",
      "nombre": "Hormonas e insulinas",
-     "Q": 663361297.5673611,
-     "n": 10306
+     "Q": 666143912.3373611,
+     "n": 10344
     },
     {
      "codigo": "8016",
@@ -881,77 +881,77 @@
     {
      "codigo": "5119",
      "nombre": "Sueros, electrolitos y nutrición",
-     "Q": 381947581.8703885,
-     "n": 6402
+     "Q": 382645261.76038855,
+     "n": 6429
     }
    ],
    "segmentos": [
     {
      "codigo": "51",
      "nombre": "Medicamentos",
-     "Q": 6651917615.566817,
-     "pct": 0.4799592798334178
+     "Q": 6670976817.886818,
+     "pct": 0.4794343795915649
     },
     {
      "codigo": "85",
      "nombre": "Salud (servicios)",
-     "Q": 2054302092.0616667,
-     "pct": 0.1482251299022116
+     "Q": 2060171860.3216667,
+     "pct": 0.1480618573065586
     },
     {
      "codigo": "42",
      "nombre": "Equipo e insumos médicos",
-     "Q": 1547935932.3109193,
-     "pct": 0.11168902837304784
+     "Q": 1561458060.8342526,
+     "pct": 0.11221994875578942
     },
     {
      "codigo": "41",
      "nombre": "Laboratorio",
-     "Q": 1140944856.033526,
-     "pct": 0.0823231890530309
+     "Q": 1144708736.6168592,
+     "pct": 0.08226871984945629
     },
     {
      "codigo": "80",
      "nombre": "Gestión",
-     "Q": 478957251.76166666,
-     "pct": 0.03455845230081584
+     "Q": 479056251.76166666,
+     "pct": 0.034429146303879714
     },
     {
      "codigo": "12",
      "nombre": "Químicos",
-     "Q": 353569175.3790974,
-     "pct": 0.02551126105186839
+     "Q": 354839193.2724307,
+     "pct": 0.025501828761448044
     },
     {
      "codigo": "43",
      "nombre": "Tecnología",
-     "Q": 227561370.5931175,
-     "pct": 0.016419354216321184
+     "Q": 227786119.2597842,
+     "pct": 0.016370690492292717
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
      "Q": 163834223.30333334,
-     "pct": 0.01182121613243022
+     "pct": 0.01177455136625423
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
-     "Q": 148426646.32284787,
-     "pct": 0.010709505197492308
+     "Q": 148588847.22284788,
+     "pct": 0.010678886125267382
     },
     {
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
-     "Q": 135249994.31666666,
-     "pct": 0.00975876335536512
+     "Q": 139013694.31666666,
+     "pct": 0.009990732408294407
     }
    ],
    "modalidades": [
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 11336491456.52,
-     "n": 220940
+     "Q": 11384805030.56,
+     "n": 221760
     },
     {
      "nombre": "Licitación Pública",
@@ -960,18 +960,18 @@
     },
     {
      "nombre": "Cotización",
-     "Q": 373412277.72,
-     "n": 771
+     "Q": 373961967.72,
+     "n": 772
     },
     {
      "nombre": "Negociaciones entre Entidades Públicas",
-     "Q": 311489589.42,
-     "n": 273
+     "Q": 313076642.18,
+     "n": 275
     },
     {
      "nombre": "Procedimientos Regulados por el artículo 44 LCE",
-     "Q": 231650121.38,
-     "n": 274
+     "Q": 236105882.87,
+     "n": 279
     },
     {
      "nombre": "Convenios y Tratados Internacionales",
@@ -980,8 +980,8 @@
     },
     {
      "nombre": "Adquisición Directa por Ausencia de Oferta",
-     "Q": 20826310.19,
-     "n": 302
+     "Q": 20837398.19,
+     "n": 303
     },
     {
      "nombre": "Arrendamientos por Licitación Pública",
@@ -1017,60 +1017,60 @@
     },
     {
      "mes": "2026-06",
-     "Q": 1776604967.19,
-     "n": 21630
+     "Q": 1776588207.19,
+     "n": 21629
     },
     {
      "mes": "2026-07",
-     "Q": 1249337494.21,
-     "n": 18168
+     "Q": 1249297892.21,
+     "n": 18166
     },
     {
      "mes": "2026-08",
-     "Q": 1139708537.46,
-     "n": 18198
+     "Q": 1139682041.46,
+     "n": 18197
     },
     {
      "mes": "2026-09",
-     "Q": 1055710661.5,
-     "n": 18560
+     "Q": 1055246847.28,
+     "n": 18547
     },
     {
      "mes": "2026-10",
-     "Q": 1349795767.47,
-     "n": 20366
+     "Q": 1348695617.47,
+     "n": 20359
     },
     {
      "mes": "2026-11",
-     "Q": 1426179308.95,
-     "n": 22125
+     "Q": 1424599170.6,
+     "n": 22091
     },
     {
      "mes": "2026-12",
-     "Q": 117873671.15,
-     "n": 1727
+     "Q": 176027798.01,
+     "n": 2568
     }
    ]
   },
   "educacion": {
    "nombre": "Educación",
-   "total": 414632830.43,
-   "procesos": 3531,
-   "adjudicaciones": 3622,
-   "proveedores": 818,
+   "total": 414958800.43,
+   "procesos": 3535,
+   "adjudicaciones": 3626,
+   "proveedores": 819,
    "compradores": 2,
    "unidades": 116,
-   "top5_proveedores_pct": 0.31600165670460606,
+   "top5_proveedores_pct": 0.31575342227764785,
    "compradores_top": [
     {
      "nombre": "MINISTERIO DE EDUCACIÓN",
-     "Q": 331208220.57,
-     "n": 2490
+     "Q": 331381220.57,
+     "n": 2492
     },
     {
      "nombre": "UNIVERSIDAD DE SAN CARLOS DE GUATEMALA -USAC-",
-     "Q": 83424609.86,
-     "n": 1041
+     "Q": 83577579.86,
+     "n": 1043
     }
    ],
    "unidades_top": [
@@ -1089,8 +1089,8 @@
     {
      "nombre": "DIVISION DE SERVICIOS GENERALES",
      "entidad": "UNIVERSIDAD DE SAN CARLOS DE GUATEMALA …",
-     "Q": 21040318.7,
-     "n": 213
+     "Q": 21129508.7,
+     "n": 214
     },
     {
      "nombre": "DIRECCIÓN DEPARTAMENTAL DE EDUCACIÓN DE GUATEMALA NORTE",
@@ -1207,14 +1207,14 @@
     {
      "codigo": "4323",
      "nombre": "Software y licencias",
-     "Q": 32338036.280952383,
-     "n": 108
+     "Q": 32511036.280952383,
+     "n": 110
     },
     {
      "codigo": "4321",
      "nombre": "Computadoras",
-     "Q": 19734910.684285715,
-     "n": 317
+     "Q": 19798690.684285715,
+     "n": 318
     },
     {
      "codigo": "8610",
@@ -1264,68 +1264,68 @@
      "codigo": "73",
      "nombre": "Producción industrial",
      "Q": 118454225.08,
-     "pct": 0.28568462597897903
+     "pct": 0.28546020703079944
     },
     {
      "codigo": "43",
      "nombre": "Tecnología",
-     "Q": 57655654.0498022,
-     "pct": 0.13905231283786598
+     "Q": 57892434.0498022,
+     "pct": 0.13951369145517895
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
      "Q": 23726381.512142856,
-     "pct": 0.057222631134966145
+     "pct": 0.05717768001921264
     },
     {
      "codigo": "56",
      "nombre": "Mobiliario",
      "Q": 22383583.76277778,
-     "pct": 0.05398410863791131
+     "pct": 0.05394170153659315
     },
     {
      "codigo": "86",
      "nombre": "Educación (servicios)",
      "Q": 20169353.685454544,
-     "pct": 0.04864388973863375
+     "pct": 0.048605677634873876
     },
     {
      "codigo": "41",
      "nombre": "Laboratorio",
      "Q": 13924835.645966839,
-     "pct": 0.0335835337291693
+     "pct": 0.03355715225592821
     },
     {
      "codigo": "25",
      "nombre": "Vehículos",
      "Q": 13367191.448397435,
-     "pct": 0.03223862286672965
+     "pct": 0.03221329788534601
     },
     {
      "codigo": "44",
      "nombre": "Oficina",
      "Q": 11776132.867033577,
-     "pct": 0.02840135175697736
+     "pct": 0.028379041135723808
     },
     {
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
      "Q": 10340637.694285715,
-     "pct": 0.02493926417636016
+     "pct": 0.024919673190616165
     },
     {
      "codigo": "60",
      "nombre": "Material educativo",
      "Q": 10209127.096468864,
-     "pct": 0.02462209055149194
+     "pct": 0.024602748720811998
     }
    ],
    "modalidades": [
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 196016136.04,
-     "n": 3499
+     "Q": 196342106.04,
+     "n": 3503
     },
     {
      "nombre": "Licitación Pública",
@@ -1416,35 +1416,35 @@
     },
     {
      "mes": "2026-12",
-     "Q": 485375.59,
-     "n": 7
+     "Q": 811345.59,
+     "n": 11
     }
    ]
   },
   "justicia": {
    "nombre": "Justicia",
-   "total": 430453162.72,
-   "procesos": 1563,
-   "adjudicaciones": 1573,
-   "proveedores": 640,
+   "total": 433057344.72,
+   "procesos": 1570,
+   "adjudicaciones": 1580,
+   "proveedores": 642,
    "compradores": 5,
    "unidades": 10,
-   "top5_proveedores_pct": 0.3961455387445271,
+   "top5_proveedores_pct": 0.39376332517868673,
    "compradores_top": [
     {
      "nombre": "MINISTERIO PÚBLICO",
-     "Q": 149561041.51,
-     "n": 451
+     "Q": 151957087.51,
+     "n": 453
     },
     {
      "nombre": "ORGANISMO JUDICIAL",
-     "Q": 118756812.31,
-     "n": 748
+     "Q": 118875048.31,
+     "n": 752
     },
     {
      "nombre": "INSTITUTO NACIONAL DE CIENCIAS FORENSES DE GUATEMALA",
-     "Q": 96961393.53,
-     "n": 217
+     "Q": 97051293.53,
+     "n": 218
     },
     {
      "nombre": "INSTITUTO DE LA DEFENSA PÚBLICA PENAL",
@@ -1461,26 +1461,26 @@
     {
      "nombre": "DEPARTAMENTO DE ADQUISICIONES DE BIENES Y SERVICIOS",
      "entidad": "ORGANISMO JUDICIAL",
-     "Q": 99715600.26,
-     "n": 688
+     "Q": 99833836.26,
+     "n": 692
     },
     {
      "nombre": "SECCION DE ADQUISICIONES",
      "entidad": "INSTITUTO NACIONAL DE CIENCIAS FORENSES…",
-     "Q": 96961393.53,
-     "n": 217
+     "Q": 97051293.53,
+     "n": 218
     },
     {
      "nombre": "DEPARTAMENTO DE EVENTOS DE COTIZACIÓN Y LICITACIÓN",
      "entidad": "MINISTERIO PÚBLICO",
-     "Q": 94339506.55,
-     "n": 21
+     "Q": 96685302.55,
+     "n": 22
     },
     {
      "nombre": "SECCION DE COMPRAS",
      "entidad": "MINISTERIO PÚBLICO",
-     "Q": 53273114.64,
-     "n": 423
+     "Q": 53323364.64,
+     "n": 424
     },
     {
      "nombre": "SECCION DE COMPRAS",
@@ -1569,16 +1569,16 @@
      "n": 1
     },
     {
+     "nombre": "COFIÑO STAHL Y COMPAÑIA, S.A.",
+     "persona": false,
+     "Q": 11042271.0,
+     "n": 6
+    },
+    {
      "nombre": "AGROINDUSTRIAS LUCIA, S.A.",
      "persona": false,
      "Q": 9292916.25,
      "n": 2
-    },
-    {
-     "nombre": "COFIÑO STAHL Y COMPAÑIA, S.A.",
-     "persona": false,
-     "Q": 8696475.0,
-     "n": 5
     }
    ],
    "familias_top": [
@@ -1597,8 +1597,8 @@
     {
      "codigo": "2510",
      "nombre": "Vehículos",
-     "Q": 39426186.8,
-     "n": 21
+     "Q": 41771982.8,
+     "n": 22
     },
     {
      "codigo": "1510",
@@ -1615,8 +1615,8 @@
     {
      "codigo": "4323",
      "nombre": "Software y licencias",
-     "Q": 17275058.56,
-     "n": 93
+     "Q": 17364958.56,
+     "n": 94
     },
     {
      "codigo": "4111",
@@ -1627,14 +1627,14 @@
     {
      "codigo": "4511",
      "nombre": "Equipo audiovisual",
-     "Q": 17062208.0,
-     "n": 10
+     "Q": 17008208.0,
+     "n": 9
     },
     {
      "codigo": "4321",
      "nombre": "Computadoras",
-     "Q": 16662615.21,
-     "n": 69
+     "Q": 16761931.21,
+     "n": 72
     },
     {
      "codigo": "4410",
@@ -1647,74 +1647,74 @@
     {
      "codigo": "25",
      "nombre": "Vehículos",
-     "Q": 47712321.25,
-     "pct": 0.11084207384726727
+     "Q": 50058117.25,
+     "pct": 0.11559235251480576
     },
     {
      "codigo": "92",
      "nombre": "Defensa",
      "Q": 44461659.0,
-     "pct": 0.10329035270422975
+     "pct": 0.10266921815804181
     },
     {
      "codigo": "80",
      "nombre": "Gestión",
      "Q": 44327447.33,
-     "pct": 0.1029785611282266
+     "pct": 0.10235930153467458
     },
     {
      "codigo": "43",
      "nombre": "Tecnología",
-     "Q": 38265575.95,
-     "pct": 0.08889602694100981
+     "Q": 38454791.95,
+     "pct": 0.08879838298289006
     },
     {
      "codigo": "15",
      "nombre": "Combustibles",
      "Q": 37045989.5,
-     "pct": 0.0860627652632618
+     "pct": 0.08554522848227562
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
      "Q": 29524876.0,
-     "pct": 0.06859021737332491
+     "pct": 0.0681777514224814
     },
     {
      "codigo": "41",
      "nombre": "Laboratorio",
      "Q": 22383334.873333335,
-     "pct": 0.05199946663626487
+     "pct": 0.051686768845372266
     },
     {
      "codigo": "73",
      "nombre": "Producción industrial",
      "Q": 21889472.28,
-     "pct": 0.050852158087728125
+     "pct": 0.05054635961469024
     },
     {
      "codigo": "45",
      "nombre": "Audiovisual",
-     "Q": 17568341.76,
-     "pct": 0.04081359665006761
+     "Q": 17514341.76,
+     "pct": 0.040443470070514964
     },
     {
      "codigo": "44",
      "nombre": "Oficina",
      "Q": 16360218.6075,
-     "pct": 0.038006965738434935
+     "pct": 0.03777841158213805
     }
    ],
    "modalidades": [
     {
      "nombre": "Licitación Pública",
-     "Q": 213968108.44,
-     "n": 34
+     "Q": 216313904.44,
+     "n": 35
     },
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 75763644.74,
-     "n": 1249
+     "Q": 76022030.74,
+     "n": 1255
     },
     {
      "nombre": "Convenios y Tratados Internacionales",
@@ -1790,8 +1790,8 @@
     },
     {
      "mes": "2026-09",
-     "Q": 30875903.6,
-     "n": 132
+     "Q": 30821903.6,
+     "n": 131
     },
     {
      "mes": "2026-10",
@@ -1805,65 +1805,65 @@
     },
     {
      "mes": "2026-12",
-     "Q": 2851986.3,
-     "n": 21
+     "Q": 5510168.3,
+     "n": 29
     }
    ]
   },
   "ejecutivo": {
    "nombre": "Ejecutivo (Adm. Central)",
-   "total": 17846835001.77,
-   "procesos": 59333,
-   "adjudicaciones": 70933,
-   "proveedores": 4316,
+   "total": 17804078969.32,
+   "procesos": 59667,
+   "adjudicaciones": 71316,
+   "proveedores": 4323,
    "compradores": 55,
    "unidades": 298,
-   "top5_proveedores_pct": 0.20243838682330417,
+   "top5_proveedores_pct": 0.2029245373425789,
    "compradores_top": [
     {
      "nombre": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
-     "Q": 6920837420.26,
-     "n": 1413
+     "Q": 6921810310.26,
+     "n": 1418
     },
     {
      "nombre": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 3213549806.61,
-     "n": 39135
+     "Q": 3230256050.04,
+     "n": 39391
     },
     {
      "nombre": "MINISTERIO DE LA DEFENSA NACIONAL",
-     "Q": 2110728426.9099998,
-     "n": 1904
+     "Q": 2111278299.46,
+     "n": 1912
     },
     {
      "nombre": "MINISTERIO DE DESARROLLO SOCIAL",
-     "Q": 1545053398.58,
-     "n": 827
+     "Q": 1478017398.58,
+     "n": 829
     },
     {
      "nombre": "MINISTERIO DE GOBERNACIÓN",
-     "Q": 1147679329.24,
-     "n": 4870
+     "Q": 1148901255.62,
+     "n": 4883
     },
     {
      "nombre": "MINISTERIO DE FINANZAS PÚBLICAS",
-     "Q": 876587562.24,
-     "n": 477
+     "Q": 876625962.24,
+     "n": 478
     },
     {
      "nombre": "MINISTERIO DE EDUCACIÓN",
-     "Q": 331208220.57,
-     "n": 2490
+     "Q": 331381220.57,
+     "n": 2492
     },
     {
      "nombre": "MINISTERIO DE CULTURA Y DEPORTES",
-     "Q": 318537224.6,
-     "n": 629
+     "Q": 318616424.6,
+     "n": 630
     },
     {
      "nombre": "MINISTERIO PÚBLICO",
-     "Q": 149561041.51,
-     "n": 451
+     "Q": 151957087.51,
+     "n": 453
     },
     {
      "nombre": "MINISTERIO DE AGRICULTURA, GANADERIA Y ALIMENTACIÓN",
@@ -1887,14 +1887,14 @@
     {
      "nombre": "CUERPO DE INGENIEROS DEL EJERCITO DE GUATEMALA TCIFVA",
      "entidad": "MINISTERIO DE LA DEFENSA NACIONAL",
-     "Q": 933663742.9799999,
-     "n": 65
+     "Q": 933584242.9799999,
+     "n": 64
     },
     {
      "nombre": "FONDO DE DESARROLLO SOCIAL",
      "entidad": "MINISTERIO DE DESARROLLO SOCIAL",
-     "Q": 900411385.53,
-     "n": 97
+     "Q": 828425385.53,
+     "n": 98
     },
     {
      "nombre": "DIRECCION GENERAL DE ADQUISICIONES DEL ESTADO",
@@ -1911,8 +1911,8 @@
     {
      "nombre": "HOSPITAL GENERAL SAN JUAN DE DIOS",
      "entidad": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 704248430.73,
-     "n": 7488
+     "Q": 710818089.18,
+     "n": 7581
     },
     {
      "nombre": "FONDO DE PROTECCION SOCIAL",
@@ -1923,14 +1923,14 @@
     {
      "nombre": "HOSPITAL ROOSEVELT",
      "entidad": "MINISTERIO DE SALUD PÚBLICA",
-     "Q": 569348292.88,
-     "n": 6270
+     "Q": 570913049.88,
+     "n": 6292
     },
     {
      "nombre": "Dirección General de la Policía Nacional Civil -PNC-",
      "entidad": "MINISTERIO DE GOBERNACIÓN",
-     "Q": 568020597.35,
-     "n": 906
+     "Q": 568838490.85,
+     "n": 912
     }
    ],
    "proveedores_top": [
@@ -1979,8 +1979,8 @@
     {
      "nombre": "COFIÑO STAHL Y COMPAÑIA, S.A.",
      "persona": false,
-     "Q": 274988087.37,
-     "n": 50
+     "Q": 277333883.37,
+     "n": 51
     },
     {
      "nombre": "J.I. COHEN, S.A.",
@@ -1999,8 +1999,8 @@
     {
      "codigo": "7214",
      "nombre": "Construcción pesada (carreteras y puentes)",
-     "Q": 3539180697.12375,
-     "n": 1002
+     "Q": 3555192997.12375,
+     "n": 1053
     },
     {
      "codigo": "8110",
@@ -2011,8 +2011,8 @@
     {
      "codigo": "5019",
      "nombre": "Alimentos preparados",
-     "Q": 854667683.9222617,
-     "n": 3139
+     "Q": 854687833.9222617,
+     "n": 3140
     },
     {
      "codigo": "8010",
@@ -2021,34 +2021,34 @@
      "n": 93
     },
     {
-     "codigo": "3011",
-     "nombre": "Concreto y cemento",
-     "Q": 655180651.9425284,
-     "n": 212
-    },
-    {
      "codigo": "2510",
      "nombre": "Vehículos",
-     "Q": 599934017.9892006,
-     "n": 260
+     "Q": 602547963.9892006,
+     "n": 264
+    },
+    {
+     "codigo": "3011",
+     "nombre": "Concreto y cemento",
+     "Q": 567749051.9425284,
+     "n": 212
     },
     {
      "codigo": "4111",
      "nombre": "Reactivos e instrumentos de laboratorio",
-     "Q": 550491939.3557258,
-     "n": 6679
+     "Q": 553022137.2557257,
+     "n": 6725
     },
     {
      "codigo": "4321",
      "nombre": "Computadoras",
-     "Q": 404166433.2744587,
-     "n": 1252
+     "Q": 405129695.5811254,
+     "n": 1269
     },
     {
      "codigo": "1510",
      "nombre": "Combustibles",
-     "Q": 253086774.36285713,
-     "n": 790
+     "Q": 253293269.86285713,
+     "n": 794
     },
     {
      "codigo": "9412",
@@ -2061,74 +2061,74 @@
     {
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
-     "Q": 3752402980.782879,
-     "pct": 0.21025593503894252
+     "Q": 3767627780.782879,
+     "pct": 0.2116159890817861
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
-     "Q": 3288296329.7533336,
-     "pct": 0.18425095146714862
+     "Q": 3288386328.7533336,
+     "pct": 0.18469848029880584
     },
     {
      "codigo": "80",
      "nombre": "Gestión",
-     "Q": 1133222289.1866667,
-     "pct": 0.06349710125488787
+     "Q": 1133370916.6866667,
+     "pct": 0.063657935838169
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
-     "Q": 1105605947.835851,
-     "pct": 0.06194969291340453
+     "Q": 1109117890.665851,
+     "pct": 0.06229571844615404
     },
     {
      "codigo": "51",
      "nombre": "Medicamentos",
-     "Q": 1087876043.1683598,
-     "pct": 0.06095624479413113
+     "Q": 1089495759.9083598,
+     "pct": 0.06119360410531652
     },
     {
      "codigo": "42",
      "nombre": "Equipo e insumos médicos",
-     "Q": 812506785.7125267,
-     "pct": 0.04552665980449443
+     "Q": 817809066.59586,
+     "pct": 0.045933803596642606
     },
     {
      "codigo": "43",
      "nombre": "Tecnología",
-     "Q": 766489731.317226,
-     "pct": 0.04294821637792963
-    },
-    {
-     "codigo": "30",
-     "nombre": "Materiales de construcción",
-     "Q": 756272011.8280505,
-     "pct": 0.04237569360354626
+     "Q": 773068419.0238928,
+     "pct": 0.04342085992519157
     },
     {
      "codigo": "25",
      "nombre": "Vehículos",
-     "Q": 742679508.3896784,
-     "pct": 0.0416140737736423
+     "Q": 745316423.056345,
+     "pct": 0.04186211622295513
+    },
+    {
+     "codigo": "30",
+     "nombre": "Materiales de construcción",
+     "Q": 669210479.0613838,
+     "pct": 0.03758748094830223
     },
     {
      "codigo": "41",
      "nombre": "Laboratorio",
-     "Q": 620670937.5831017,
-     "pct": 0.034777647550478574
+     "Q": 623653817.266435,
+     "pct": 0.0350287042840641
     }
    ],
    "modalidades": [
     {
      "nombre": "Licitación Pública",
-     "Q": 8103652358.89,
-     "n": 760
+     "Q": 8038962154.89,
+     "n": 763
     },
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 3358149188.25,
-     "n": 66307
+     "Q": 3378817311.51,
+     "n": 66681
     },
     {
      "nombre": "Convenios y Tratados Internacionales",
@@ -2147,8 +2147,8 @@
     },
     {
      "nombre": "Cotización",
-     "Q": 736293340.03,
-     "n": 1385
+     "Q": 737074382.03,
+     "n": 1387
     },
     {
      "nombre": "Arrendamiento o Adquisición de Bienes Inmuebles",
@@ -2157,8 +2157,8 @@
     },
     {
      "nombre": "Negociaciones entre Entidades Públicas",
-     "Q": 202135871.63,
-     "n": 210
+     "Q": 202101800.37,
+     "n": 209
     }
    ],
    "meses": [
@@ -2189,8 +2189,8 @@
     },
     {
      "mes": "2026-06",
-     "Q": 1389874213.96,
-     "n": 5619
+     "Q": 1302374213.96,
+     "n": 5618
     },
     {
      "mes": "2026-07",
@@ -2204,35 +2204,35 @@
     },
     {
      "mes": "2026-09",
-     "Q": 2566076654.96,
-     "n": 4960
+     "Q": 2565917704.96,
+     "n": 4957
     },
     {
      "mes": "2026-10",
-     "Q": 2080719158.23,
-     "n": 6750
+     "Q": 2079868748.23,
+     "n": 6749
     },
     {
      "mes": "2026-11",
-     "Q": 2139750350.99,
-     "n": 7777
+     "Q": 2138405330.64,
+     "n": 7766
     },
     {
      "mes": "2026-12",
-     "Q": 63210481.9,
-     "n": 576
+     "Q": 110308829.8,
+     "n": 926
     }
    ]
   },
   "municipal": {
    "nombre": "Municipalidades",
-   "total": 14149638504.43,
-   "procesos": 16581,
-   "adjudicaciones": 16588,
-   "proveedores": 2825,
+   "total": 14265385659.66,
+   "procesos": 16682,
+   "adjudicaciones": 16689,
+   "proveedores": 2835,
    "compradores": 345,
    "unidades": 273,
-   "top5_proveedores_pct": 0.09338421604525853,
+   "top5_proveedores_pct": 0.09290981931235004,
    "compradores_top": [
     {
      "nombre": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
@@ -2256,13 +2256,13 @@
     },
     {
      "nombre": "MUNICIPALIDAD DE SAN JOSÉ ACATEMPA, JUTIAPA",
-     "Q": 150246327.98,
-     "n": 36
+     "Q": 151419780.13,
+     "n": 38
     },
     {
      "nombre": "MUNICIPALIDAD DE COBÁN, ALTA VERAPAZ",
-     "Q": 150096006.43,
-     "n": 66
+     "Q": 150185006.43,
+     "n": 67
     },
     {
      "nombre": "MUNICIPALIDAD DE SAN PEDRO CARCHA, ALTA VERAPAZ",
@@ -2281,8 +2281,8 @@
     },
     {
      "nombre": "MUNICIPALIDAD DE SANTA CATARINA PINULA, GUATEMALA",
-     "Q": 109636422.2,
-     "n": 184
+     "Q": 109955172.2,
+     "n": 188
     }
    ],
    "unidades_top": [
@@ -2313,14 +2313,14 @@
     {
      "nombre": "DIRECCION MUNICIPAL DE PLANIFICACION. DMP.",
      "entidad": "MUNICIPALIDAD DE SAN JOSÉ ACATEMPA, JUT…",
-     "Q": 150246327.98,
-     "n": 36
+     "Q": 151419780.13,
+     "n": 38
     },
     {
      "nombre": "UNIDAD DE COMPRAS",
      "entidad": "MUNICIPALIDAD DE COBÁN, ALTA VERAPAZ",
-     "Q": 150096006.43,
-     "n": 66
+     "Q": 150185006.43,
+     "n": 67
     },
     {
      "nombre": "UNIDAD DE COMPRAS",
@@ -2375,8 +2375,8 @@
     {
      "nombre": "MOLINA,RODRIGUEZ,,QUITZE,FERNANDA",
      "persona": true,
-     "Q": 112064229.56,
-     "n": 69
+     "Q": 116105734.56,
+     "n": 73
     },
     {
      "nombre": "PORTILLO,LIMA,,EDDIE,ERLY DANNIERY",
@@ -2413,20 +2413,20 @@
     {
      "codigo": "7214",
      "nombre": "Construcción pesada (carreteras y puentes)",
-     "Q": 3721288313.299017,
-     "n": 3681
+     "Q": 3780082646.949017,
+     "n": 3713
     },
     {
      "codigo": "8110",
      "nombre": "Servicios de ingeniería",
-     "Q": 1360041611.9198768,
-     "n": 732
+     "Q": 1367350786.9198768,
+     "n": 736
     },
     {
      "codigo": "3012",
      "nombre": "Materiales viales",
-     "Q": 1029632660.3509208,
-     "n": 1248
+     "Q": 1040348934.4509208,
+     "n": 1261
     },
     {
      "codigo": "7315",
@@ -2437,117 +2437,117 @@
     {
      "codigo": "3011",
      "nombre": "Concreto y cemento",
-     "Q": 487964619.48031044,
-     "n": 1827
+     "Q": 492734169.4731676,
+     "n": 1839
     },
     {
      "codigo": "2210",
      "nombre": "Maquinaria pesada",
-     "Q": 451356947.051013,
-     "n": 662
+     "Q": 451536747.051013,
+     "n": 664
     },
     {
      "codigo": "3017",
      "nombre": "Puertas y ventanas",
-     "Q": 439707893.19009334,
-     "n": 825
+     "Q": 441705191.82009333,
+     "n": 829
     },
     {
      "codigo": "8612",
      "nombre": "Obras y servicios educativos",
-     "Q": 418457660.73380953,
-     "n": 324
+     "Q": 419981430.2538095,
+     "n": 326
     },
     {
      "codigo": "5020",
      "nombre": "Agua y bebidas",
-     "Q": 396017814.4059851,
-     "n": 341
+     "Q": 400232864.4059851,
+     "n": 345
     },
     {
      "codigo": "8310",
      "nombre": "Servicios públicos (energía, agua)",
-     "Q": 306923145.27835244,
-     "n": 257
+     "Q": 307722415.27835244,
+     "n": 258
     }
    ],
    "segmentos": [
     {
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
-     "Q": 4093883343.2124133,
-     "pct": 0.28932776918157244
+     "Q": 4158235009.7374134,
+     "pct": 0.29149124383620206
     },
     {
      "codigo": "30",
      "nombre": "Materiales de construcción",
-     "Q": 2184742107.4015293,
-     "pct": 0.15440268009091013
+     "Q": 2203941537.267244,
+     "pct": 0.1544957556597718
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
-     "Q": 1488135355.7365396,
-     "pct": 0.10517126322843025
+     "Q": 1495444530.7365396,
+     "pct": 0.10483029105658136
     },
     {
      "codigo": "73",
      "nombre": "Producción industrial",
      "Q": 718938166.9777007,
-     "pct": 0.050809649077085184
+     "pct": 0.05039738736336665
     },
     {
      "codigo": "86",
      "nombre": "Educación (servicios)",
-     "Q": 455091537.9855043,
-     "pct": 0.0321627678221619
+     "Q": 458420119.6483615,
+     "pct": 0.032135136797927094
     },
     {
      "codigo": "22",
      "nombre": "Maquinaria de construcción",
-     "Q": 451356947.051013,
-     "pct": 0.03189883239135057
+     "Q": 451536747.051013,
+     "pct": 0.03165261408444634
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
-     "Q": 438694513.4403127,
-     "pct": 0.031003937895866755
+     "Q": 442909563.4403127,
+     "pct": 0.03104785065101906
     },
     {
      "codigo": "70",
      "nombre": "Servicios agrícolas",
-     "Q": 392917676.2535942,
-     "pct": 0.02776874307640995
+     "Q": 393007676.2535942,
+     "pct": 0.027549740724146756
     },
     {
      "codigo": "83",
      "nombre": "Servicios públicos",
-     "Q": 311859891.96585244,
-     "pct": 0.02204013140464434
+     "Q": 312659161.96585244,
+     "pct": 0.021917329781696512
     },
     {
      "codigo": "71",
      "nombre": "Minería",
      "Q": 285842190.1065928,
-     "pct": 0.02020137758410582
+     "pct": 0.020037466699193714
     }
    ],
    "modalidades": [
     {
      "nombre": "Licitación Pública",
-     "Q": 10666010211.69,
-     "n": 3100
+     "Q": 10762778984.99,
+     "n": 3133
     },
     {
      "nombre": "Cotización",
-     "Q": 2584509206.59,
-     "n": 4345
+     "Q": 2599700900.17,
+     "n": 4371
     },
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 696921996.29,
-     "n": 8614
+     "Q": 700192231.36,
+     "n": 8655
     },
     {
      "nombre": "Adquisición Directa por Ausencia de Oferta",
@@ -2556,8 +2556,8 @@
     },
     {
      "nombre": "Arrendamiento o Adquisición de Bienes Inmuebles",
-     "Q": 33185246.97,
-     "n": 149
+     "Q": 33701700.25,
+     "n": 150
     },
     {
      "nombre": "Arrendamientos por Licitación Pública",
@@ -2633,51 +2633,51 @@
     },
     {
      "mes": "2026-12",
-     "Q": 149977736.94,
-     "n": 189
+     "Q": 265724892.17,
+     "n": 290
     }
    ]
   }
  },
  "mspas": {
-  "total": 3213549806.61,
-  "procesos": 39135,
-  "adjudicaciones": 50338,
-  "proveedores": 1560,
+  "total": 3230256050.04,
+  "procesos": 39391,
+  "adjudicaciones": 50642,
+  "proveedores": 1562,
   "compradores": 1,
   "unidades": 88,
-  "top5_proveedores_pct": 0.23344492736877115,
+  "top5_proveedores_pct": 0.23274170624668913,
   "compradores_top": [
    {
     "nombre": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 3213549806.61,
-    "n": 39135
+    "Q": 3230256050.04,
+    "n": 39391
    }
   ],
   "unidades_top": [
    {
     "nombre": "HOSPITAL GENERAL SAN JUAN DE DIOS",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 704248430.73,
-    "n": 7488
+    "Q": 710818089.18,
+    "n": 7581
    },
    {
     "nombre": "HOSPITAL ROOSEVELT",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 569348292.88,
-    "n": 6270
+    "Q": 570913049.88,
+    "n": 6292
    },
    {
     "nombre": "HOSPITAL REGIONAL DE OCCIDENTE QUETZALTENANGO",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 137045606.75,
-    "n": 1372
+    "Q": 138235193.36,
+    "n": 1387
    },
    {
     "nombre": "HOSPITAL REGIONAL DE HUEHUETENANGO \"DR. JORGE VIDES MOLINA\"",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 111553544.69,
-    "n": 844
+    "Q": 111463544.69,
+    "n": 843
    },
    {
     "nombre": "HOSPITAL PEDRO DE BETHANCOURT",
@@ -2688,14 +2688,14 @@
    {
     "nombre": "UNIDAD ESPECIAL DE EJECUCIÓN DE PROGRAMAS Y PROYECTOS DE SA…",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 85186003.35,
-    "n": 26
+    "Q": 85243728.35,
+    "n": 27
    },
    {
     "nombre": "HOSPITAL REGIONAL DE CUILAPA ''LICENCIADO GUILLERMO FERNÁND…",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 83904434.26,
-    "n": 1074
+    "Q": 83947284.26,
+    "n": 1075
    },
    {
     "nombre": "HOSPITAL DE ESCUINTLA",
@@ -2706,8 +2706,8 @@
    {
     "nombre": "HOSPITAL REGIONAL DE ZACAPA",
     "entidad": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 62739168.93,
-    "n": 783
+    "Q": 62822802.93,
+    "n": 784
    },
    {
     "nombre": "HOSPITAL NACIONAL DE ESPECIALIDADES QUIRÚRGICAS DE VILLA NU…",
@@ -2720,8 +2720,8 @@
    {
     "nombre": "LABYMED, S.A.",
     "persona": false,
-    "Q": 216724161.01,
-    "n": 2499
+    "Q": 218110406.01,
+    "n": 2511
    },
    {
     "nombre": "J.I. COHEN, S.A.",
@@ -2732,14 +2732,14 @@
    {
     "nombre": "SERVICIOS QUIRURGICOS, S.A.",
     "persona": false,
-    "Q": 160144834.23,
-    "n": 2306
+    "Q": 160163742.73,
+    "n": 2320
    },
    {
     "nombre": "COMPAÑIA DE EQUIPO MEDICO-HOSPITALARIO, S.A.",
     "persona": false,
-    "Q": 108711107.59,
-    "n": 1256
+    "Q": 108934357.59,
+    "n": 1260
    },
    {
     "nombre": "AGENCIA FARMACEUTICA INTERNACIONAL, S.A.",
@@ -2750,20 +2750,20 @@
    {
     "nombre": "PRODUCTOS ROCHE GUATEMALA, S.A.",
     "persona": false,
-    "Q": 84465204.53,
-    "n": 1035
+    "Q": 85240833.09,
+    "n": 1045
    },
    {
     "nombre": "DISGUA DISTRIBUIDORA GUATEMALTECA, S.A.",
     "persona": false,
-    "Q": 59806920.0,
-    "n": 228
+    "Q": 60523720.0,
+    "n": 236
    },
    {
     "nombre": "OXI-RENT, S.A.",
     "persona": false,
-    "Q": 56888766.47,
-    "n": 905
+    "Q": 57095326.47,
+    "n": 909
    },
    {
     "nombre": "CENTRO DISTRIBUIDOR, S.A.",
@@ -2774,52 +2774,52 @@
    {
     "nombre": "ABBOTT LABORATORIOS, LIMITADA",
     "persona": false,
-    "Q": 50703349.46,
-    "n": 718
+    "Q": 50843307.46,
+    "n": 720
    }
   ],
   "familias_top": [
    {
     "codigo": "4111",
     "nombre": "Reactivos e instrumentos de laboratorio",
-    "Q": 506702416.0977875,
-    "n": 6434
+    "Q": 509232613.99778754,
+    "n": 6480
    },
    {
     "codigo": "5110",
     "nombre": "Medicamentos antiinfecciosos",
-    "Q": 191523341.73573774,
-    "n": 3669
+    "Q": 191810408.23573774,
+    "n": 3678
    },
    {
     "codigo": "4229",
     "nombre": "Instrumental quirúrgico",
-    "Q": 173688094.2557179,
-    "n": 3172
+    "Q": 175282108.38905123,
+    "n": 3204
    },
    {
     "codigo": "5113",
     "nombre": "Medicamentos hematológicos",
-    "Q": 136115128.80092028,
-    "n": 1589
+    "Q": 136117122.8509203,
+    "n": 1590
    },
    {
     "codigo": "5119",
     "nombre": "Sueros, electrolitos y nutrición",
-    "Q": 126189622.04038852,
-    "n": 2262
+    "Q": 126385872.18038853,
+    "n": 2268
    },
    {
     "codigo": "5114",
     "nombre": "Medicamentos del sistema nervioso",
-    "Q": 120395473.34343255,
-    "n": 2285
+    "Q": 120716613.89343254,
+    "n": 2293
    },
    {
     "codigo": "8516",
     "nombre": "Arrendamiento y mantenimiento de equipo médico",
-    "Q": 107034036.11,
-    "n": 851
+    "Q": 107236386.11,
+    "n": 854
    },
    {
     "codigo": "5111",
@@ -2830,83 +2830,83 @@
    {
     "codigo": "5120",
     "nombre": "Inmunoglobulinas y vacunas",
-    "Q": 91130480.80654761,
+    "Q": 91141468.60654762,
     "n": 1150
    },
    {
     "codigo": "4222",
     "nombre": "Insumos intravenosos",
-    "Q": 84276604.50391342,
-    "n": 1413
+    "Q": 84628164.81724675,
+    "n": 1422
    }
   ],
   "segmentos": [
    {
     "codigo": "51",
     "nombre": "Medicamentos",
-    "Q": 984172512.8006638,
-    "pct": 0.3062571212608263
+    "Q": 985792229.5406638,
+    "pct": 0.30517464073117573
    },
    {
     "codigo": "42",
     "nombre": "Equipo e insumos médicos",
-    "Q": 709306716.0167117,
-    "pct": 0.2207237350290099
+    "Q": 714578246.900045,
+    "pct": 0.22121411919999237
    },
    {
     "codigo": "41",
     "nombre": "Laboratorio",
-    "Q": 570482137.9486212,
-    "pct": 0.17752397575266693
+    "Q": 573465017.6319544,
+    "pct": 0.177529275929954
    },
    {
     "codigo": "85",
     "nombre": "Salud (servicios)",
-    "Q": 146833431.18833333,
-    "pct": 0.045691973059297036
+    "Q": 147035781.18833333,
+    "pct": 0.04551830533264154
    },
    {
     "codigo": "72",
     "nombre": "Construcción y mantenimiento",
-    "Q": 80880533.14333333,
-    "pct": 0.025168594859481846
+    "Q": 84592833.14333333,
+    "pct": 0.02618765566348396
    },
    {
     "codigo": "50",
     "nombre": "Alimentos",
-    "Q": 77407119.78567363,
-    "pct": 0.024087729907423167
+    "Q": 77564520.68567364,
+    "pct": 0.02401188001326185
    },
    {
     "codigo": "12",
     "nombre": "Químicos",
-    "Q": 70909073.20662662,
-    "pct": 0.022065652463444836
+    "Q": 71922823.09995995,
+    "pct": 0.02226536286467735
    },
    {
     "codigo": "81",
     "nombre": "Ingeniería",
     "Q": 68349931.52333334,
-    "pct": 0.021269292725055424
+    "pct": 0.0211592921627643
    },
    {
     "codigo": "15",
     "nombre": "Combustibles",
-    "Q": 62522808.403333336,
-    "pct": 0.01945599482377065
+    "Q": 62797703.903333336,
+    "pct": 0.019440472498319667
    },
    {
     "codigo": "80",
     "nombre": "Gestión",
     "Q": 44412525.90166666,
-    "pct": 0.013820394446762224
+    "pct": 0.013748918108555731
    }
   ],
   "modalidades": [
    {
     "nombre": "Compra Directa con Oferta Electrónica",
-    "Q": 2288985372.61,
-    "n": 49127
+    "Q": 2305130838.04,
+    "n": 49429
    },
    {
     "nombre": "Licitación Pública",
@@ -2915,8 +2915,8 @@
    },
    {
     "nombre": "Cotización",
-    "Q": 366503993.84,
-    "n": 756
+    "Q": 367053683.84,
+    "n": 757
    },
    {
     "nombre": "Convenios y Tratados Internacionales",
@@ -2930,8 +2930,8 @@
    },
    {
     "nombre": "Adquisición Directa por Ausencia de Oferta",
-    "Q": 10396245.77,
-    "n": 98
+    "Q": 10407333.77,
+    "n": 99
    },
    {
     "nombre": "Arrendamientos por Cotización",
@@ -2987,43 +2987,38 @@
    },
    {
     "mes": "2026-09",
-    "Q": 259274293.92,
-    "n": 2994
+    "Q": 259184293.92,
+    "n": 2993
    },
    {
     "mes": "2026-10",
-    "Q": 419892956.36,
-    "n": 4634
+    "Q": 419042546.36,
+    "n": 4633
    },
    {
     "mes": "2026-11",
-    "Q": 438464120.08,
-    "n": 4949
+    "Q": 438177355.73,
+    "n": 4942
    },
    {
     "mes": "2026-12",
-    "Q": 27991064.49,
-    "n": 371
+    "Q": 45924482.27,
+    "n": 636
    }
   ],
-  "compra_directa_pct_adj": 0.9759426278358297,
-  "compra_directa_pct_Q": 0.712291861138032,
-  "top2_unidades_pct": 0.39632082906893784
+  "compra_directa_pct_adj": 0.976047549464871,
+  "compra_directa_pct_Q": 0.7136062288348491,
+  "top2_unidades_pct": 0.39678933162098046
  },
  "hoy": {
-  "fecha": "2026-12-02",
-  "Q": 187478267.07999998,
-  "adjudicaciones": 1353,
-  "procesos": 1258,
+  "fecha": "2026-12-03",
+  "Q": 213598663.89,
+  "adjudicaciones": 1169,
+  "procesos": 1100,
   "top_comprador": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-  "top_comprador_Q": 57729158.71
+  "top_comprador_Q": 40223949.08
  },
  "dias": [
-  {
-   "fecha": "2026-10-01",
-   "Q": 232361031.05,
-   "n": 892
-  },
   {
    "fecha": "2026-10-02",
    "Q": 282205064.74,
@@ -3041,18 +3036,18 @@
   },
   {
    "fecha": "2026-10-05",
-   "Q": 428577367.89,
-   "n": 1347
+   "Q": 428548867.89,
+   "n": 1346
   },
   {
    "fecha": "2026-10-06",
-   "Q": 180991684.45,
-   "n": 1251
+   "Q": 180905994.45,
+   "n": 1249
   },
   {
    "fecha": "2026-10-07",
-   "Q": 890198920.83,
-   "n": 1287
+   "Q": 890190920.83,
+   "n": 1286
   },
   {
    "fecha": "2026-10-08",
@@ -3086,8 +3081,8 @@
   },
   {
    "fecha": "2026-10-14",
-   "Q": 241516503.16,
-   "n": 1560
+   "Q": 241476703.16,
+   "n": 1559
   },
   {
    "fecha": "2026-10-15",
@@ -3096,8 +3091,8 @@
   },
   {
    "fecha": "2026-10-16",
-   "Q": 233579444.74,
-   "n": 1492
+   "Q": 232729034.74,
+   "n": 1491
   },
   {
    "fecha": "2026-10-17",
@@ -3126,13 +3121,13 @@
   },
   {
    "fecha": "2026-10-22",
-   "Q": 271744376.88,
-   "n": 1667
+   "Q": 271716731.88,
+   "n": 1666
   },
   {
    "fecha": "2026-10-23",
-   "Q": 225183387.55,
-   "n": 1423
+   "Q": 225095637.55,
+   "n": 1422
   },
   {
    "fecha": "2026-10-24",
@@ -3161,8 +3156,8 @@
   },
   {
    "fecha": "2026-10-29",
-   "Q": 252752316.23,
-   "n": 1390
+   "Q": 252668316.23,
+   "n": 1389
   },
   {
    "fecha": "2026-10-30",
@@ -3196,13 +3191,13 @@
   },
   {
    "fecha": "2026-11-05",
-   "Q": 258212222.96,
-   "n": 1351
+   "Q": 258110527.13,
+   "n": 1342
   },
   {
    "fecha": "2026-11-06",
-   "Q": 247213702.52,
-   "n": 1344
+   "Q": 247145846.62,
+   "n": 1343
   },
   {
    "fecha": "2026-11-07",
@@ -3216,23 +3211,23 @@
   },
   {
    "fecha": "2026-11-10",
-   "Q": 190894877.28,
-   "n": 1333
+   "Q": 190872377.28,
+   "n": 1332
   },
   {
    "fecha": "2026-11-11",
-   "Q": 411277493.24,
-   "n": 1479
+   "Q": 411263918.24,
+   "n": 1477
   },
   {
    "fecha": "2026-11-12",
-   "Q": 225250983.05,
-   "n": 1496
+   "Q": 224246183.05,
+   "n": 1493
   },
   {
    "fecha": "2026-11-13",
-   "Q": 303245371.25,
-   "n": 1244
+   "Q": 303191656.25,
+   "n": 1241
   },
   {
    "fecha": "2026-11-15",
@@ -3246,23 +3241,23 @@
   },
   {
    "fecha": "2026-11-17",
-   "Q": 199207495.68,
-   "n": 2023
+   "Q": 199076795.68,
+   "n": 2020
   },
   {
    "fecha": "2026-11-18",
-   "Q": 275362913.33,
-   "n": 1533
+   "Q": 275163470.98,
+   "n": 1525
   },
   {
    "fecha": "2026-11-19",
-   "Q": 193376900.79,
-   "n": 1628
+   "Q": 193185057.79,
+   "n": 1624
   },
   {
    "fecha": "2026-11-20",
-   "Q": 247620673.94,
-   "n": 1204
+   "Q": 247348519.94,
+   "n": 1200
   },
   {
    "fecha": "2026-11-21",
@@ -3276,48 +3271,53 @@
   },
   {
    "fecha": "2026-11-23",
-   "Q": 538415580.15,
-   "n": 1720
+   "Q": 538383480.15,
+   "n": 1719
   },
   {
    "fecha": "2026-11-24",
-   "Q": 307033999.6,
-   "n": 2097
+   "Q": 306842136.5,
+   "n": 2093
   },
   {
    "fecha": "2026-11-25",
-   "Q": 207476145.35999998,
-   "n": 1956
+   "Q": 207309195.35999998,
+   "n": 1952
   },
   {
    "fecha": "2026-11-26",
-   "Q": 315561124.44,
-   "n": 1337
+   "Q": 315521274.44,
+   "n": 1336
   },
   {
    "fecha": "2026-11-27",
-   "Q": 427124609.03,
-   "n": 1403
+   "Q": 427053840.69,
+   "n": 1401
   },
   {
    "fecha": "2026-11-28",
-   "Q": 8971202.09,
-   "n": 233
+   "Q": 8955312.09,
+   "n": 231
   },
   {
    "fecha": "2026-11-30",
-   "Q": 254176565.41,
-   "n": 1373
+   "Q": 254018719.41,
+   "n": 1371
   },
   {
    "fecha": "2026-12-01",
-   "Q": 162321102.3,
-   "n": 1130
+   "Q": 162141261.04,
+   "n": 1126
   },
   {
    "fecha": "2026-12-02",
-   "Q": 187478267.08,
-   "n": 1353
+   "Q": 187316527.08,
+   "n": 1349
+  },
+  {
+   "fecha": "2026-12-03",
+   "Q": 213598663.89000002,
+   "n": 1169
   }
  ],
  "constelacion": {
@@ -3325,42 +3325,42 @@
    {
     "id": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 10645787631.09
+    "Q": 10684008553.95
    },
    {
     "id": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
     "nombre": "MINISTERIO DE COMUNICACIONES, INFRAESTR…",
-    "Q": 6920837420.26
+    "Q": 6921810310.26
    },
    {
     "id": "MINISTERIO DE SALUD PÚBLICA",
     "nombre": "MINISTERIO DE SALUD PÚBLICA",
-    "Q": 3213549806.61
+    "Q": 3230256050.04
    },
    {
     "id": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
     "nombre": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -…",
-    "Q": 2575238815.4300003
+    "Q": 2575627036.67
    },
    {
     "id": "MINISTERIO DE LA DEFENSA NACIONAL",
     "nombre": "MINISTERIO DE LA DEFENSA NACIONAL",
-    "Q": 2110728426.9100003
+    "Q": 2111278299.46
    },
    {
     "id": "MINISTERIO DE DESARROLLO SOCIAL",
     "nombre": "MINISTERIO DE DESARROLLO SOCIAL",
-    "Q": 1545053398.58
+    "Q": 1478017398.58
    },
    {
     "id": "EMPRESA PORTUARIA QUETZAL -EPQ-",
     "nombre": "EMPRESA PORTUARIA QUETZAL -EPQ-",
-    "Q": 1383303587.89
+    "Q": 1383309557.89
    },
    {
     "id": "MINISTERIO DE GOBERNACIÓN",
     "nombre": "MINISTERIO DE GOBERNACIÓN",
-    "Q": 1147679329.2400002
+    "Q": 1148901255.6200001
    },
    {
     "id": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
@@ -3370,7 +3370,7 @@
    {
     "id": "MINISTERIO DE FINANZAS PÚBLICAS",
     "nombre": "MINISTERIO DE FINANZAS PÚBLICAS",
-    "Q": 876587562.2400001
+    "Q": 876625962.2400001
    },
    {
     "id": "FIDEICOMISO DE TRANSPORTE DE LA CIUDAD DE GUATEMALA",
@@ -3380,7 +3380,7 @@
    {
     "id": "INSTITUTO TÉCNICO DE CAPACITACIÓN Y PRODUCTIVIDAD -INTECAP-",
     "nombre": "INSTITUTO TÉCNICO DE CAPACITACIÓN Y PRO…",
-    "Q": 546739307.36
+    "Q": 547580758.68
    },
    {
     "id": "MUNICIPALIDAD DE QUETZALTENANGO, QUETZALTENANGO",
@@ -3390,7 +3390,7 @@
    {
     "id": "MINISTERIO DE EDUCACIÓN",
     "nombre": "MINISTERIO DE EDUCACIÓN",
-    "Q": 331208220.57
+    "Q": 331381220.57
    }
   ],
   "proveedores": [
@@ -3404,13 +3404,13 @@
     "id": "GT-NIT-107291649",
     "nombre": "PLENITUD 365, S.A.",
     "persona": false,
-    "Q": 256713725.63
+    "Q": 257589189.59
    },
    {
     "id": "GT-NIT-11846135",
     "nombre": "UNOPS, OFICINA DE SERVICIOS PARA PROYEC…",
     "persona": false,
-    "Q": 208816319.15
+    "Q": 213272080.64000002
    },
    {
     "id": "GT-NIT-12073172",
@@ -3452,7 +3452,7 @@
     "id": "GT-NIT-14946211",
     "nombre": "DISTRIBUIDORA DE ELECTRICIDAD DE OCCIDE…",
     "persona": false,
-    "Q": 551441788.59
+    "Q": 551442897.8299999
    },
    {
     "id": "GT-NIT-15758036",
@@ -3470,7 +3470,7 @@
     "id": "GT-NIT-1700510",
     "nombre": "PRODUCTOS ROCHE GUATEMALA, S.A.",
     "persona": false,
-    "Q": 246903720.85
+    "Q": 247773871.81
    },
    {
     "id": "GT-NIT-22319700",
@@ -3482,13 +3482,13 @@
     "id": "GT-NIT-22339655",
     "nombre": "SERVICIO DE COMERCIO INTERNACIONAL, S.A.",
     "persona": false,
-    "Q": 109498290.1
+    "Q": 110412216.39999999
    },
    {
     "id": "GT-NIT-22345388",
     "nombre": "J.I. COHEN, S.A.",
     "persona": false,
-    "Q": 1538213514.5
+    "Q": 1538476825.84
    },
    {
     "id": "GT-NIT-2342855",
@@ -3530,13 +3530,13 @@
     "id": "GT-NIT-30428378",
     "nombre": "LABYMED, S.A.",
     "persona": false,
-    "Q": 334632343.8
+    "Q": 336140388.8
    },
    {
     "id": "GT-NIT-320811",
     "nombre": "COMPAÑIA FARMACEUTICA LANQUETIN, S.A.",
     "persona": false,
-    "Q": 931706363.07
+    "Q": 933032185.32
    },
    {
     "id": "GT-NIT-32374399",
@@ -3566,7 +3566,7 @@
     "id": "GT-NIT-332917",
     "nombre": "COFIÑO STAHL Y COMPAÑIA, S.A.",
     "persona": false,
-    "Q": 256438832.87
+    "Q": 256451882.57
    },
    {
     "id": "GT-NIT-40247538",
@@ -3584,19 +3584,19 @@
     "id": "GT-NIT-44835035",
     "nombre": "RENTAS Y SERVICIOS EMPRESARIALES DE LAS…",
     "persona": false,
-    "Q": 152290731.05
+    "Q": 153278256.05
    },
    {
     "id": "GT-NIT-4556984",
     "nombre": "COMPAÑIA DE EQUIPO MEDICO-HOSPITALARIO,…",
     "persona": false,
-    "Q": 154661347.85
+    "Q": 154982597.85
    },
    {
     "id": "GT-NIT-46129359",
     "nombre": "GRUPO FARMACEUTICO CARINSA, S.A.",
     "persona": false,
-    "Q": 167981621.0
+    "Q": 168126236.6
    },
    {
     "id": "GT-NIT-5592321",
@@ -3614,7 +3614,7 @@
     "id": "GT-NIT-5801338",
     "nombre": "SERVICIOS QUIRURGICOS, S.A.",
     "persona": false,
-    "Q": 295721459.61
+    "Q": 295770818.11
    },
    {
     "id": "GT-NIT-58577246",
@@ -3632,7 +3632,7 @@
     "id": "GT-NIT-6177999",
     "nombre": "DROGUERIA Y LABORATORIO PHARMALAT, S.A.",
     "persona": false,
-    "Q": 168677978.82999998
+    "Q": 168875934.82999998
    },
    {
     "id": "GT-NIT-62240439",
@@ -3692,13 +3692,13 @@
     "id": "GT-NIT-735442",
     "nombre": "CENTRO DISTRIBUIDOR, S.A.",
     "persona": false,
-    "Q": 354626958.73
+    "Q": 362312109.01
    },
    {
     "id": "GT-NIT-7477279",
     "nombre": "AGENCIA FARMACEUTICA INTERNACIONAL, S.A.",
     "persona": false,
-    "Q": 608726506.24
+    "Q": 608695191.66
    },
    {
     "id": "GT-NIT-78485428",
@@ -3728,7 +3728,7 @@
     "id": "GT-NIT-8372977",
     "nombre": "PRODUCTOS DEL AIRE DE GUATEMALA, S.A.",
     "persona": false,
-    "Q": 146012983.67000002
+    "Q": 147362983.67000002
    },
    {
     "id": "GT-NIT-8476276",
@@ -3740,7 +3740,7 @@
     "id": "GT-NIT-89120426",
     "nombre": "AVIV FARMACEUTICA, S.A.",
     "persona": false,
-    "Q": 263645179.9
+    "Q": 263760839.9
    },
    {
     "id": "GT-NIT-91715385",
@@ -3752,7 +3752,7 @@
     "id": "GT-NIT-94197016",
     "nombre": "REUS PHARMA, S.A.",
     "persona": false,
-    "Q": 577669929.9499999
+    "Q": 579794787.9499999
    }
   ],
   "aristas": [
@@ -3774,27 +3774,27 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-107291649",
-    "Q": 256713725.63
+    "Q": 257589189.59
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-11846135",
-    "Q": 208816319.15
+    "Q": 213272080.64000002
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-1700510",
-    "Q": 162438516.32
+    "Q": 162533038.72
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-22339655",
-    "Q": 83681296.33
+    "Q": 84550962.63
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-22345388",
-    "Q": 1269535940.16
+    "Q": 1269799251.5
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
@@ -3809,12 +3809,12 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-30428378",
-    "Q": 117908182.79
+    "Q": 118029982.79
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-320811",
-    "Q": 883368111.1
+    "Q": 884646761.1
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
@@ -3824,27 +3824,27 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-44835035",
-    "Q": 142098276.05
+    "Q": 142996026.05
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-4556984",
-    "Q": 45950240.26
+    "Q": 46048240.26
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-46129359",
-    "Q": 161542271.0
+    "Q": 161686886.6
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-5801338",
-    "Q": 135576625.38
+    "Q": 135607075.38
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-6177999",
-    "Q": 162426345.79
+    "Q": 162624301.79
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
@@ -3859,12 +3859,12 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-735442",
-    "Q": 301795210.36
+    "Q": 309480360.64
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-7477279",
-    "Q": 493592860.21
+    "Q": 493561545.63
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
@@ -3874,17 +3874,17 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-8372977",
-    "Q": 67409340.19
+    "Q": 68759340.19
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-89120426",
-    "Q": 258489103.4
+    "Q": 258604763.4
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-94197016",
-    "Q": 570323095.3
+    "Q": 571696828.3
    },
    {
     "s": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
@@ -3899,7 +3899,7 @@
    {
     "s": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
     "t": "GT-NIT-14946211",
-    "Q": 551441788.59
+    "Q": 551442897.8299999
    },
    {
     "s": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
@@ -3909,7 +3909,7 @@
    {
     "s": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
     "t": "GT-NIT-332917",
-    "Q": 5757128.87
+    "Q": 5770178.57
    },
    {
     "s": "INSTITUTO NACIONAL DE ELECTRIFICACIÓN -INDE",
@@ -4109,12 +4109,12 @@
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-1700510",
-    "Q": 84465204.53
+    "Q": 85240833.09
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-22339655",
-    "Q": 25816993.77
+    "Q": 25861253.77
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
@@ -4124,12 +4124,12 @@
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-30428378",
-    "Q": 216724161.01
+    "Q": 218110406.01
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-320811",
-    "Q": 48338251.97
+    "Q": 48385424.22
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
@@ -4144,12 +4144,12 @@
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-44835035",
-    "Q": 10192455.0
+    "Q": 10282230.0
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-4556984",
-    "Q": 108711107.59
+    "Q": 108934357.59
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
@@ -4159,7 +4159,7 @@
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-5801338",
-    "Q": 160144834.23
+    "Q": 160163742.73
    },
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
@@ -4189,7 +4189,7 @@
    {
     "s": "MINISTERIO DE SALUD PÚBLICA",
     "t": "GT-NIT-94197016",
-    "Q": 7346834.65
+    "Q": 8097959.65
    },
    {
     "s": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
