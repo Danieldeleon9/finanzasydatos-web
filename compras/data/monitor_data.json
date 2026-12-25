@@ -1,15 +1,15 @@
 {
- "corte": "2026-12-23",
+ "corte": "2026-12-24",
  "anio": "2026",
  "fuente": "Guatecompras OCDS (ocds.guatecompras.gt), Minfin — CC BY 4.0",
  "general": {
-  "total": 55315046726.259995,
-  "procesos": 281963,
-  "adjudicaciones": 296243,
-  "proveedores": 10411,
+  "total": 55321846052.96,
+  "procesos": 281979,
+  "adjudicaciones": 296259,
+  "proveedores": 10412,
   "compradores": 492,
   "unidades": 861,
-  "top5_proveedores_pct": 0.09444487853844437,
+  "top5_proveedores_pct": 0.09443327079882356,
   "compradores_top": [
    {
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
@@ -420,8 +420,8 @@
    {
     "codigo": "2510",
     "nombre": "Vehículos",
-    "Q": 964797030.8884871,
-    "n": 1047
+    "Q": 965209063.3884871,
+    "n": 1049
    },
    {
     "codigo": "5019",
@@ -483,73 +483,73 @@
     "codigo": "72",
     "nombre": "Construcción y mantenimiento",
     "Q": 9063300430.982492,
-    "pct": 0.16384873497141647
+    "pct": 0.16382859715682896
    },
    {
     "codigo": "51",
     "nombre": "Medicamentos",
     "Q": 7072572347.847746,
-    "pct": 0.12785982777612204
+    "pct": 0.12784411317505787
    },
    {
     "codigo": "81",
     "nombre": "Ingeniería",
-    "Q": 6040062887.871287,
-    "pct": 0.10919384951009826
+    "Q": 6040152879.871287,
+    "pct": 0.10918205574862787
    },
    {
     "codigo": "30",
     "nombre": "Materiales de construcción",
-    "Q": 3214928646.0086627,
-    "pct": 0.05812032776395402
+    "Q": 3215228228.5086627,
+    "pct": 0.058118599755884896
    },
    {
     "codigo": "83",
     "nombre": "Servicios públicos",
     "Q": 3128988828.59617,
-    "pct": 0.056566685084453325
+    "pct": 0.05655973276091992
    },
    {
     "codigo": "85",
     "nombre": "Salud (servicios)",
     "Q": 2348067816.657207,
-    "pct": 0.04244898912003444
+    "pct": 0.04244377193070139
    },
    {
     "codigo": "42",
     "nombre": "Equipo e insumos médicos",
     "Q": 2211404905.7006345,
-    "pct": 0.039978360980951734
+    "pct": 0.03997344744395624
    },
    {
     "codigo": "80",
     "nombre": "Gestión",
     "Q": 2075210299.5660148,
-    "pct": 0.03751619897992131
+    "pct": 0.037511588054733404
    },
    {
     "codigo": "50",
     "nombre": "Alimentos",
     "Q": 1833826974.832693,
-    "pct": 0.03315240758826135
+    "pct": 0.03314833299447668
    },
    {
     "codigo": "43",
     "nombre": "Tecnología",
-    "Q": 1589762777.1131434,
-    "pct": 0.02874015066787293
+    "Q": 1590652602.1131434,
+    "pct": 0.028752702876010325
    }
   ],
   "modalidades": [
    {
     "nombre": "Licitación Pública",
-    "Q": 24064655129.98,
-    "n": 4652
+    "Q": 24066756129.98,
+    "n": 4653
    },
    {
     "nombre": "Compra Directa con Oferta Electrónica",
-    "Q": 14501758914.76,
-    "n": 268807
+    "Q": 14502472906.76,
+    "n": 268817
    },
    {
     "nombre": "Procedimientos regulados por el artículo 54 LCE",
@@ -558,8 +558,8 @@
    },
    {
     "nombre": "Cotización",
-    "Q": 4111524784.81,
-    "n": 7185
+    "Q": 4115509119.51,
+    "n": 7190
    },
    {
     "nombre": "Convenios y Tratados Internacionales",
@@ -640,8 +640,8 @@
    },
    {
     "mes": "2026-12",
-    "Q": 4052421528.9900002,
-    "n": 19253
+    "Q": 4059220855.69,
+    "n": 19269
    }
   ],
   "tipos_entidad": [
@@ -652,8 +652,8 @@
    },
    {
     "nombre": "Gobiernos Locales (Municipalidades, Mancomunidades, etc.)",
-    "Q": 15690754643.53,
-    "n": 18220
+    "Q": 15696040153.23,
+    "n": 18226
    },
    {
     "nombre": "Entidades Descentralizadas, Autónomas y de Seguridad Social",
@@ -662,8 +662,8 @@
    },
    {
     "nombre": "Empresas Públicas (Nacionales y Municipales)",
-    "Q": 5468595866.9,
-    "n": 11096
+    "Q": 5468685858.9,
+    "n": 11097
    },
    {
     "nombre": "Fideicomisos con fondos públicos",
@@ -2226,13 +2226,13 @@
   },
   "municipal": {
    "nombre": "Municipalidades",
-   "total": 15690754643.529999,
-   "procesos": 18220,
-   "adjudicaciones": 18227,
+   "total": 15696040153.23,
+   "procesos": 18226,
+   "adjudicaciones": 18233,
    "proveedores": 2938,
    "compradores": 345,
    "unidades": 274,
-   "top5_proveedores_pct": 0.08781514005753473,
+   "top5_proveedores_pct": 0.08778556904662688,
    "compradores_top": [
     {
      "nombre": "MUNICIPALIDAD DE GUATEMALA, GUATEMALA",
@@ -2381,14 +2381,14 @@
     {
      "nombre": "PORTILLO,LIMA,,EDDIE,ERLY DANNIERY",
      "persona": true,
-     "Q": 111538145.96000001,
-     "n": 38
+     "Q": 111987945.96000001,
+     "n": 39
     },
     {
      "nombre": "RAMOS,SANDOVAL,,SERGIO,MAURICIO",
      "persona": true,
-     "Q": 106759444.5,
-     "n": 34
+     "Q": 108860444.5,
+     "n": 35
     },
     {
      "nombre": "PORTILLO,CORADO,,NAYELI,MARISOL",
@@ -2455,8 +2455,8 @@
     {
      "codigo": "2210",
      "nombre": "Maquinaria pesada",
-     "Q": 481648995.1488966,
-     "n": 710
+     "Q": 484162027.6488966,
+     "n": 713
     },
     {
      "codigo": "8612",
@@ -2476,78 +2476,78 @@
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
      "Q": 4658663076.785423,
-     "pct": 0.2969049725537834
+     "pct": 0.29680499229780216
     },
     {
      "codigo": "30",
      "nombre": "Materiales de construcción",
-     "Q": 2451866576.181771,
-     "pct": 0.15626186451094531
+     "Q": 2452166158.681771,
+     "pct": 0.15622833114230747
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
      "Q": 1649933794.8300319,
-     "pct": 0.10515324675670545
+     "pct": 0.105117837283979
     },
     {
      "codigo": "73",
      "nombre": "Producción industrial",
      "Q": 719890189.7554785,
-     "pct": 0.04587989590751274
+     "pct": 0.04586444623788353
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
      "Q": 542704868.8249351,
-     "pct": 0.034587556886482615
+     "pct": 0.03457590981718118
     },
     {
      "codigo": "86",
      "nombre": "Educación (servicios)",
      "Q": 497754293.56045866,
-     "pct": 0.03172277591923885
+     "pct": 0.03171209354086856
     },
     {
      "codigo": "22",
      "nombre": "Maquinaria de construcción",
-     "Q": 481648995.1488966,
-     "pct": 0.030696356299695377
+     "Q": 484162027.6488966,
+     "pct": 0.030846125705741367
     },
     {
      "codigo": "70",
      "nombre": "Servicios agrícolas",
      "Q": 415160497.2914153,
-     "pct": 0.02645892480783928
+     "pct": 0.026450014987122836
     },
     {
      "codigo": "83",
      "nombre": "Servicios públicos",
      "Q": 355083674.90474135,
-     "pct": 0.02263012091971996
+     "pct": 0.02262250041655702
     },
     {
      "codigo": "71",
      "nombre": "Minería",
      "Q": 319339119.6529564,
-     "pct": 0.020352056157135454
+     "pct": 0.020345202773149215
     }
    ],
    "modalidades": [
     {
      "nombre": "Licitación Pública",
-     "Q": 11908080271.23,
-     "n": 3530
+     "Q": 11910181271.23,
+     "n": 3531
     },
     {
      "nombre": "Cotización",
-     "Q": 2801911898.25,
-     "n": 4702
+     "Q": 2805006407.95,
+     "n": 4706
     },
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 763477264.32,
-     "n": 9415
+     "Q": 763567264.32,
+     "n": 9416
     },
     {
      "nombre": "Adquisición Directa por Ausencia de Oferta",
@@ -2633,8 +2633,8 @@
     },
     {
      "mes": "2026-12",
-     "Q": 1692063181.04,
-     "n": 1832
+     "Q": 1697348690.74,
+     "n": 1838
     }
    ]
   }
@@ -3011,19 +3011,14 @@
   "top2_unidades_pct": 0.3993542759080204
  },
  "hoy": {
-  "fecha": "2026-12-23",
-  "Q": 229192363.11,
-  "adjudicaciones": 1355,
-  "procesos": 1336,
-  "top_comprador": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-  "top_comprador_Q": 60970414.06
+  "fecha": "2026-12-24",
+  "Q": 6799326.7,
+  "adjudicaciones": 16,
+  "procesos": 16,
+  "top_comprador": "MUNICIPALIDAD DE COMAPA, JUTIAPA",
+  "top_comprador_Q": 2101000.0
  },
  "dias": [
-  {
-   "fecha": "2026-10-22",
-   "Q": 268783217.64,
-   "n": 1621
-  },
   {
    "fecha": "2026-10-23",
    "Q": 223896197.22,
@@ -3318,6 +3313,11 @@
    "fecha": "2026-12-23",
    "Q": 229192363.11,
    "n": 1355
+  },
+  {
+   "fecha": "2026-12-24",
+   "Q": 6799326.7,
+   "n": 16
   }
  ],
  "constelacion": {
@@ -3325,7 +3325,7 @@
    {
     "id": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 11234464681.150002
+    "Q": 11234464681.15
    },
    {
     "id": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
