@@ -3,18 +3,18 @@
  "anio": "2026",
  "fuente": "Guatecompras OCDS (ocds.guatecompras.gt), Minfin — CC BY 4.0",
  "general": {
-  "total": 55327207781.36,
-  "procesos": 281984,
-  "adjudicaciones": 296264,
+  "total": 55326989553.729996,
+  "procesos": 281973,
+  "adjudicaciones": 296253,
   "proveedores": 10412,
   "compradores": 492,
   "unidades": 861,
-  "top5_proveedores_pct": 0.09442411932398413,
+  "top5_proveedores_pct": 0.09442449176340188,
   "compradores_top": [
    {
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-    "Q": 11234464681.15,
-    "n": 180540
+    "Q": 11234246453.52,
+    "n": 180529
    },
    {
     "nombre": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
@@ -482,62 +482,62 @@
    {
     "codigo": "72",
     "nombre": "Construcción y mantenimiento",
-    "Q": 9063300430.982492,
-    "pct": 0.16381272062017851
+    "Q": 9063179678.352493,
+    "pct": 0.16381118422412844
    },
    {
     "codigo": "51",
     "nombre": "Medicamentos",
     "Q": 7072572347.847746,
-    "pct": 0.1278317238743888
+    "pct": 0.1278322280842575
    },
    {
     "codigo": "81",
     "nombre": "Ingeniería",
     "Q": 6040152879.871287,
-    "pct": 0.10917147497738434
+    "pct": 0.10917190558516619
    },
    {
     "codigo": "30",
     "nombre": "Materiales de construcción",
-    "Q": 3215228228.5086627,
-    "pct": 0.05811296751526811
+    "Q": 3215201130.175329,
+    "pct": 0.05811270694663287
    },
    {
     "codigo": "83",
     "nombre": "Servicios públicos",
     "Q": 3132488328.59617,
-    "pct": 0.05661750256718215
+    "pct": 0.05661772588501494
    },
    {
     "codigo": "85",
     "nombre": "Salud (servicios)",
     "Q": 2348067816.657207,
-    "pct": 0.04243965872877977
+    "pct": 0.042439826124588166
    },
    {
     "codigo": "42",
     "nombre": "Equipo e insumos médicos",
     "Q": 2211404905.7006345,
-    "pct": 0.03996957363978284
+    "pct": 0.03996973129277278
    },
    {
     "codigo": "80",
     "nombre": "Gestión",
     "Q": 2075210299.5660148,
-    "pct": 0.037507952827960406
+    "pct": 0.037508100771517755
    },
    {
     "codigo": "50",
     "nombre": "Alimentos",
     "Q": 1833826974.832693,
-    "pct": 0.03314512060828268
+    "pct": 0.03314525134341168
    },
    {
     "codigo": "43",
     "nombre": "Tecnología",
     "Q": 1590652602.1131434,
-    "pct": 0.028749916467843906
+    "pct": 0.028750029866859185
    }
   ],
   "modalidades": [
@@ -548,8 +548,8 @@
    },
    {
     "nombre": "Compra Directa con Oferta Electrónica",
-    "Q": 14502630565.16,
-    "n": 268819
+    "Q": 14502412337.53,
+    "n": 268808
    },
    {
     "nombre": "Procedimientos regulados por el artículo 54 LCE",
@@ -585,8 +585,8 @@
   "meses": [
    {
     "mes": "2026-01",
-    "Q": 3523009791.68,
-    "n": 17414
+    "Q": 3522991581.68,
+    "n": 17412
    },
    {
     "mes": "2026-02",
@@ -605,8 +605,8 @@
    },
    {
     "mes": "2026-05",
-    "Q": 5013305331.88,
-    "n": 25084
+    "Q": 5013292899.13,
+    "n": 25083
    },
    {
     "mes": "2026-06",
@@ -615,18 +615,18 @@
    },
    {
     "mes": "2026-07",
-    "Q": 3716033764.04,
-    "n": 23311
+    "Q": 3715937249.04,
+    "n": 23309
    },
    {
     "mes": "2026-08",
-    "Q": 3908905996.09,
-    "n": 23376
+    "Q": 3908894426.21,
+    "n": 23375
    },
    {
     "mes": "2026-09",
-    "Q": 6815869695.41,
-    "n": 23855
+    "Q": 6815853815.41,
+    "n": 23852
    },
    {
     "mes": "2026-10",
@@ -635,8 +635,8 @@
    },
    {
     "mes": "2026-11",
-    "Q": 6270400230.2300005,
-    "n": 28000
+    "Q": 6270336610.2300005,
+    "n": 27998
    },
    {
     "mes": "2026-12",
@@ -657,8 +657,8 @@
    },
    {
     "nombre": "Entidades Descentralizadas, Autónomas y de Seguridad Social",
-    "Q": 13377700440.74,
-    "n": 186623
+    "Q": 13377482213.11,
+    "n": 186612
    },
    {
     "nombre": "Empresas Públicas (Nacionales y Municipales)",
@@ -680,18 +680,18 @@
  "sectores": {
   "salud": {
    "nombre": "Salud",
-   "total": 14671670050.39,
-   "procesos": 222489,
-   "adjudicaciones": 234443,
+   "total": 14671451822.760002,
+   "procesos": 222478,
+   "adjudicaciones": 234432,
    "proveedores": 2774,
    "compradores": 2,
    "unidades": 190,
-   "top5_proveedores_pct": 0.27004641091589177,
+   "top5_proveedores_pct": 0.27005042766821835,
    "compradores_top": [
     {
      "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
-     "Q": 11234464681.15,
-     "n": 180540
+     "Q": 11234246453.52,
+     "n": 180529
     },
     {
      "nombre": "MINISTERIO DE SALUD PÚBLICA",
@@ -801,8 +801,8 @@
     {
      "nombre": "SERVICIOS QUIRURGICOS, S.A.",
      "persona": false,
-     "Q": 307919249.65,
-     "n": 5863
+     "Q": 307911249.65,
+     "n": 5862
     },
     {
      "nombre": "AVIV FARMACEUTICA, S.A.",
@@ -890,68 +890,68 @@
      "codigo": "51",
      "nombre": "Medicamentos",
      "Q": 6915565148.278008,
-     "pct": 0.4713550076117054
+     "pct": 0.47136201868923483
     },
     {
      "codigo": "85",
      "nombre": "Salud (servicios)",
      "Q": 2285870194.895,
-     "pct": 0.15580163587677173
+     "pct": 0.15580395331761931
     },
     {
      "codigo": "42",
      "nombre": "Equipo e insumos médicos",
      "Q": 1649220286.3874133,
-     "pct": 0.11240849069827426
+     "pct": 0.11241016269630233
     },
     {
      "codigo": "41",
      "nombre": "Laboratorio",
      "Q": 1166541785.1718574,
-     "pct": 0.07950981593542915
+     "pct": 0.07951099858857777
     },
     {
      "codigo": "80",
      "nombre": "Gestión",
      "Q": 483609924.6983333,
-     "pct": 0.03296215925231212
+     "pct": 0.03296264954147914
     },
     {
      "codigo": "12",
      "nombre": "Químicos",
      "Q": 366769593.05499023,
-     "pct": 0.024998489728525544
+     "pct": 0.024998861563653576
     },
     {
      "codigo": "43",
      "nombre": "Tecnología",
      "Q": 284160469.75645083,
-     "pct": 0.019367970297893753
+     "pct": 0.01936825838296584
     },
     {
      "codigo": "81",
      "nombre": "Ingeniería",
      "Q": 165064953.24333334,
-     "pct": 0.01125059060600573
+     "pct": 0.011250757950707105
     },
     {
      "codigo": "50",
      "nombre": "Alimentos",
      "Q": 157955992.58451453,
-     "pct": 0.010766054037612152
+     "pct": 0.010766214175169458
     },
     {
      "codigo": "72",
      "nombre": "Construcción y mantenimiento",
-     "Q": 148721789.81666666,
-     "pct": 0.010136664013427249
+     "Q": 148601037.18666667,
+     "pct": 0.010128584340654008
     }
    ],
    "modalidades": [
     {
      "nombre": "Compra Directa con Oferta Electrónica",
-     "Q": 12010489060.89,
-     "n": 232204
+     "Q": 12010270833.26,
+     "n": 232193
     },
     {
      "nombre": "Licitación Pública",
@@ -992,8 +992,8 @@
    "meses": [
     {
      "mes": "2026-01",
-     "Q": 1052693142.04,
-     "n": 14934
+     "Q": 1052674932.04,
+     "n": 14932
     },
     {
      "mes": "2026-02",
@@ -1012,8 +1012,8 @@
     },
     {
      "mes": "2026-05",
-     "Q": 1403791280.91,
-     "n": 20176
+     "Q": 1403778848.16,
+     "n": 20175
     },
     {
      "mes": "2026-06",
@@ -1022,18 +1022,18 @@
     },
     {
      "mes": "2026-07",
-     "Q": 1239586616.6,
-     "n": 18029
+     "Q": 1239490101.6,
+     "n": 18027
     },
     {
      "mes": "2026-08",
-     "Q": 1135185202.07,
-     "n": 18139
+     "Q": 1135173632.19,
+     "n": 18138
     },
     {
      "mes": "2026-09",
-     "Q": 1047664402.17,
-     "n": 18404
+     "Q": 1047648522.17,
+     "n": 18401
     },
     {
      "mes": "2026-10",
@@ -1042,8 +1042,8 @@
     },
     {
      "mes": "2026-11",
-     "Q": 1380952745.64,
-     "n": 21337
+     "Q": 1380889125.64,
+     "n": 21335
     },
     {
      "mes": "2026-12",
@@ -3136,8 +3136,8 @@
   },
   {
    "fecha": "2026-11-19",
-   "Q": 191333492.04,
-   "n": 1582
+   "Q": 191269872.04,
+   "n": 1580
   },
   {
    "fecha": "2026-11-20",
@@ -3325,7 +3325,7 @@
    {
     "id": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "nombre": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOC…",
-    "Q": 11234464681.15
+    "Q": 11234246453.52
    },
    {
     "id": "MINISTERIO DE COMUNICACIONES, INFRAESTRUCTURA Y VIVIENDA",
@@ -3614,7 +3614,7 @@
     "id": "GT-NIT-5801338",
     "nombre": "SERVICIOS QUIRURGICOS, S.A.",
     "persona": false,
-    "Q": 307919249.65
+    "Q": 307911249.65
    },
    {
     "id": "GT-NIT-58577246",
@@ -3839,7 +3839,7 @@
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
     "t": "GT-NIT-5801338",
-    "Q": 140275271.72
+    "Q": 140267271.72
    },
    {
     "s": "INSTITUTO GUATEMALTECO DE SEGURIDAD SOCIAL -IGSS-",
